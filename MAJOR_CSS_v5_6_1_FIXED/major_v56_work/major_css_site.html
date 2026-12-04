@@ -1,0 +1,1869 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#090909">
+<meta name="color-scheme" content="dark">
+<title>MAJOR CSS — турнир по Counter Shot: Source</title>
+<!-- MAJOR CSS site v5.6 -->
+<meta name="keywords" content="MAJOR CSS, Counter Shot Source, CS Source турнир, киберспорт, призовой фонд">
+<meta name="robots" content="index, follow">
+<meta name="description" content="MAJOR CSS — официальный турнир по Counter Shot: Source. 64 команды, single elimination, призовой фонд 100 000 ₽.">
+<meta property="og:title" content="MAJOR CSS — турнир по Counter Shot: Source">
+<meta property="og:description" content="Официальный турнир по Counter Shot: Source. 64 команды, призовой фонд 100 000 ₽. Регистрация открыта.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAJOR CSS">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="__ORIGIN__/">
+<meta property="og:image" content="__ORIGIN__/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MAJOR CSS — турнир по Counter Shot: Source">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="__ORIGIN__/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M0 0h32v24l-8 8H0z' fill='%23e32636'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='900' text-anchor='middle' fill='white' font-family='Arial'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Manrope:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#08090b;--panel:#111317;--red:#e32636;--red2:#ff4655;--white:#f4f4f5;--muted:#a3a5ad;--line:#292d35;--amber:#e3a52b;
+--display:"Oswald","Arial Narrow",Impact,sans-serif;--body:"Manrope",Arial,Helvetica,sans-serif}
+html,body{color-scheme:dark;background:var(--bg);color:var(--white)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--white);font-family:var(--body);line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+:focus-visible{outline:2px solid var(--red2);outline-offset:3px}
+.wrap{width:min(1240px,calc(100% - 40px));margin:auto}
+.skip{position:absolute;left:-999px;top:8px;background:var(--red);padding:10px 14px;z-index:20;font-weight:800}
+.skip:focus{left:8px}
+
+header{position:sticky;top:0;z-index:10;background:#090a0de6;border-bottom:1px solid #ffffff12;backdrop-filter:blur(14px);padding-top:env(safe-area-inset-top,0px)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:700;font-size:20px;letter-spacing:2px;line-height:1.1}
+.mark{width:38px;height:38px;display:grid;place-items:center;background:var(--red);clip-path:polygon(0 0,100% 0,100% 75%,75% 100%,0 100%);font-size:20px}
+.brand small{display:block;font-family:var(--body);font-weight:600;color:var(--muted);font-size:10px;letter-spacing:1.5px}
+.links{display:flex;gap:16px;font-size:14px;font-weight:600;color:#c4c5ca}
+.links a{padding:6px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.links a:hover{color:#fff}
+.links a.active{color:#fff;border-color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--red);padding:14px 22px;font-weight:800;font-size:14px;clip-path:polygon(0 0,100% 0,100% 78%,90% 100%,0 100%);transition:background .2s,transform .2s}
+.btn:hover{background:var(--red2);transform:translateY(-2px)}
+.btn.secondary{background:transparent;box-shadow:inset 0 0 0 1px #ffffff55;clip-path:none}
+.btn.secondary:hover{background:#ffffff12}
+.menu{display:block;background:none;border:0;color:#fff;font-size:26px;width:44px;height:44px;cursor:pointer}
+
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 80% 50%,#8e142440 0,transparent 40%),linear-gradient(115deg,#090a0d 35%,#170b10 100%)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(120deg,transparent 0 48px,#ffffff08 49px 50px);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;min-height:620px;padding:70px 0}
+.eyebrow{color:var(--red2);font-size:13px;font-weight:800;letter-spacing:.5px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(64px,11vw,136px);line-height:.86;letter-spacing:-1px;margin:18px 0 22px;text-transform:uppercase}
+h1 span{color:var(--red);display:block}
+.subtitle{font-size:18px;color:#c9cad0;max-width:520px;line-height:1.65;margin:0}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero-load{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.hero-load:nth-child(2){animation-delay:.08s}.hero-load:nth-child(3){animation-delay:.16s}.hero-load:nth-child(4){animation-delay:.24s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+.facts{margin:0;display:grid;gap:0;border-left:2px solid var(--red)}
+.facts div{padding:18px 0 18px 24px;border-bottom:1px solid var(--line)}
+.facts div:last-child{border-bottom:0}
+.facts dt{color:var(--muted);font-size:13px;font-weight:600}
+.facts dd{margin:2px 0 0;font-family:var(--display);font-weight:700;font-size:clamp(34px,4.5vw,52px);line-height:1.05}
+
+section{padding:88px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(34px,5vw,54px);line-height:1.05;margin:0;text-transform:uppercase;letter-spacing:.5px}
+.section-head p{color:var(--muted);max-width:400px;line-height:1.6;font-size:14px;margin:0}
+
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}
+.feature{background:var(--panel);border:1px solid var(--line);padding:32px;position:relative;overflow:hidden}
+.feature:after{content:"";position:absolute;width:170px;height:170px;border:1px solid #e3263630;transform:rotate(45deg);right:-75px;bottom:-90px}
+.feature h3{font-size:22px;margin:0 0 12px}
+.feature p{color:var(--muted);font-size:15px;line-height:1.7;max-width:520px;margin:0}
+
+.prize{background:linear-gradient(120deg,#1b0b10,#111317 70%);border:1px solid #6e1b27;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.prize strong{font-family:var(--display);font-size:clamp(46px,8vw,84px);line-height:1}
+.prize p{color:var(--muted);margin:8px 0 0;font-size:14px}
+.prize-mark{font-family:var(--display);font-size:96px;line-height:1;color:#e3263633;font-weight:700}
+.note{color:var(--muted);font-size:13px;margin:14px 0 0}
+
+.ladder{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rung{display:grid;grid-template-columns:150px 1fr 96px;gap:16px;align-items:center}
+.rung-name{font-weight:800;font-size:14px}
+.rung-bar{height:34px;background:#ffffff08;position:relative}
+.rung-bar i{position:absolute;inset:0 auto 0 0;width:calc(var(--w)*1%);background:linear-gradient(90deg,#8e1424,var(--red));clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,0 100%);transform-origin:left;transform:scaleX(0);transition:transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i)*90ms)}
+.rung-bar b{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-family:var(--display);font-size:18px;z-index:1}
+.rung-count{color:var(--muted);font-size:13px;text-align:right}
+.ladder.in .rung-bar i{transform:none}
+.rung.final .rung-bar i{background:linear-gradient(90deg,var(--amber),#ffd36b)}
+.rung.final .rung-bar b{color:#111}
+.format-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.format-card{background:var(--panel);padding:26px;border:1px solid var(--line)}
+.num{font-family:var(--display);font-size:15px;color:var(--red2);font-weight:700;letter-spacing:1px}
+.format-card h3{margin:16px 0 8px;font-size:19px}
+.format-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+
+.status{display:flex;align-items:center;gap:8px;color:#d2d3d7;font-size:13px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 10px var(--amber);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.notice{background:#101216;border:1px dashed #414650;padding:26px;color:var(--muted);font-size:14px;line-height:1.7;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.notice strong{color:#fff;font-size:16px}
+
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.faq details{background:var(--panel);border:1px solid var(--line);padding:0;transition:border-color .2s}
+.faq details[open]{border-color:#6e1b27}
+.faq summary{cursor:pointer;font-weight:800;font-size:15px;padding:19px 48px 19px 20px;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);color:var(--red2);font-size:22px;font-weight:400;transition:transform .2s}
+.faq details[open] summary:after{transform:translateY(-50%) rotate(45deg)}
+.faq details p{color:var(--muted);font-size:14px;line-height:1.65;margin:0;padding:0 20px 20px}
+.faq a{color:var(--red2);text-decoration:underline;text-underline-offset:3px}
+
+.cta{padding-top:20px}
+.cta h2{font-size:clamp(30px,5vw,46px);margin:0 0 10px}
+.cta p{color:var(--muted);margin:0 0 20px}
+
+footer{border-top:1px solid var(--line);padding:34px 0 calc(34px + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:13px}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.foot strong{color:#fff;font-family:var(--display);letter-spacing:2px;font-size:16px}
+.foot a:hover{color:#fff}
+
+@media(max-width:860px){
+.hero .wrap{grid-template-columns:1fr;min-height:0;padding:56px 0}
+.facts{grid-template-columns:repeat(3,1fr);border-left:0;border-top:2px solid var(--red)}
+.facts div{padding:16px 12px 0 0;border-bottom:0}
+}
+@media(max-width:760px){
+.links{display:none;position:absolute;top:calc(72px + env(safe-area-inset-top,0px));left:0;right:0;background:#0b0c0f;padding:10px 16px 12px;flex-direction:column;gap:2px;border-bottom:1px solid var(--line)}
+.links a,.links button{padding:0 4px;font-size:14px;min-height:34px;line-height:34px;display:flex;align-items:center}
+.links.open{display:flex}
+.menu{display:block}
+
+.about-grid,.format-grid,.faq{grid-template-columns:1fr}
+.section-head{display:block}
+.section-head p,.section-head .status{margin-top:12px}
+.prize{padding:26px}.prize-mark{display:none}
+.rung{grid-template-columns:1fr 70px;gap:4px 10px}
+.rung-bar{grid-column:1/-1;grid-row:2;height:30px}
+.rung-count{grid-row:1;grid-column:2}
+section{padding:64px 0}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*:before,*:after{animation:none!important;transition:none!important}
+.rung-bar i{transform:none}
+}
+
+.btn{color:#fff;border:0;cursor:pointer;font-family:var(--body)}
+.linkbtn{background:none;border:0;color:var(--muted);cursor:pointer;font:inherit;padding:0;text-decoration:underline;text-underline-offset:3px}
+.linkbtn:hover,.linkbtn:focus-visible{color:#fff}
+.linkbtn:active{color:#fff;opacity:.9}
+.reg .acts .linkbtn[data-a="no"]:hover,.reg .acts .linkbtn[data-a="no"]:active{color:#fff}
+/* Компактная админ-панель v2.2 */
+.adminbar{position:sticky;top:calc(56px + env(safe-area-inset-top,0px));z-index:9;background:#14080c;border-bottom:1px solid #5a1520;font-size:12px}
+.adminbar[hidden]{display:none!important}
+.adminbar .ab-inner{max-width:var(--max,1120px);margin:0 auto;padding:6px 12px}
+.adminbar .ab-top{display:flex;align-items:center;gap:8px;min-height:36px}
+.adminbar .ab-who{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#e8c4ca}
+.adminbar .ab-who strong{color:#fff;font-weight:700}
+.adminbar .ab-chip{flex-shrink:0;border:1px solid #6e1b27;background:#1b0b10;color:#ffb4bc;font:inherit;font-size:11px;font-weight:700;padding:5px 10px;border-radius:999px;cursor:pointer;line-height:1.2}
+.adminbar .ab-chip.on{background:var(--red,#e32636);border-color:var(--red,#e32636);color:#fff}
+.adminbar .ab-chip:active{transform:scale(.97)}
+.adminbar .ab-toggle{flex-shrink:0;width:36px;height:36px;border:1px solid #6e1b27;background:#1b0b10;color:#fff;font-size:16px;line-height:1;cursor:pointer;border-radius:8px;padding:0}
+.adminbar.collapsed .ab-body{display:none}
+.adminbar .ab-body{padding:6px 0 8px;border-top:1px solid #3a1018;margin-top:4px}
+.adminbar .ab-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.adminbar .ab-grid .ab-btn{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px 10px;border:1px solid #6e1b27;background:#1b0b10;color:#fff;font:inherit;font-size:13px;font-weight:700;cursor:pointer;border-radius:8px;text-decoration:none;text-align:center}
+.adminbar .ab-grid .ab-btn:active{background:#2a1016}
+.adminbar .ab-grid .ab-btn b{color:var(--red2,#ff4655);font-weight:800}
+.adminbar .ab-sec{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:8px;padding-top:6px;border-top:1px solid #2a1016}
+.adminbar .ab-sec .linkbtn{font-size:12px;padding:6px 0;min-height:32px}
+.adminbar.user-mode .ab-admin-only{display:none!important}
+@media(min-width:720px){
+  .adminbar .ab-inner{padding:6px 20px}
+  .adminbar .ab-grid{grid-template-columns:repeat(4,1fr);gap:8px}
+  .adminbar .ab-grid .ab-btn{min-height:40px;font-size:13px}
+}
+dialog{background:var(--panel);color:var(--white);border:1px solid #6e1b27;padding:0;width:min(400px,calc(100% - 24px));color-scheme:dark}
+dialog::backdrop{background:#000a;backdrop-filter:blur(4px)}
+.dlg{padding:28px;display:grid;gap:14px}
+.dlg h2{font-size:28px}
+.dlg label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--muted)}
+.dlg input{background:#0b0c0f;border:1px solid var(--line);color:#fff;padding:13px 14px;font:inherit;font-size:16px;color-scheme:dark;-webkit-color-scheme:dark}
+.dlg input:focus-visible{outline:2px solid var(--red2);outline-offset:0;border-color:var(--red2)}
+.password-wrap{position:relative;display:flex;width:100%;align-items:center}
+.password-wrap input{width:100%;min-width:0;padding-right:52px!important}
+.password-toggle{position:absolute;right:5px;top:50%;transform:translateY(-50%);width:40px;height:40px;display:grid;place-items:center;border:0;border-radius:6px;background:transparent;color:#a3a5ad;cursor:pointer;padding:0}
+.password-toggle:hover{background:#ffffff12;color:#fff}
+.password-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.password-toggle:focus-visible{outline:2px solid var(--red2);outline-offset:1px}
+.dlg .row{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.err{color:var(--red2);font-size:13px;min-height:18px;margin:0}
+
+dialog{max-height:min(92vh,100dvh - 24px);overflow:auto;-webkit-overflow-scrolling:touch}
+.dlg textarea{background:#0b0c0f;border:1px solid var(--line);color:#fff;padding:12px 14px;font:inherit;font-size:14px;resize:vertical;color-scheme:dark}
+.dlg textarea:focus-visible{outline:2px solid var(--red2);border-color:var(--red2)}
+#edDlg{width:min(760px,calc(100% - 24px))}
+.hint{color:var(--muted);font-size:12px;margin:0;line-height:1.5}.hint code{color:#fff}
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.news article{background:var(--panel);border:1px solid var(--line);border-left:2px solid var(--red);padding:24px}
+.news h3{margin:0 0 8px;font-size:18px}.news p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}
+.prizelist{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
+.prizelist li{display:flex;justify-content:space-between;gap:16px;background:var(--panel);border:1px solid var(--line);padding:16px 20px;font-weight:800}
+.prizelist li span:last-child{font-family:var(--display);font-size:22px;color:var(--amber)}
+.sched{list-style:none;margin:0;padding:0;border-left:2px solid var(--red)}
+.sched li{display:flex;justify-content:space-between;gap:16px;padding:18px 0 18px 24px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.sched li:last-child{border-bottom:0}.sched span:first-child{font-weight:800}.sched span:last-child{color:var(--muted)}
+.teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.team{background:var(--panel);border:1px solid var(--line);padding:13px 16px;font-weight:600;font-size:14px;display:flex;gap:12px;overflow-wrap:anywhere}
+.team b{font-family:var(--display);color:var(--red2);min-width:24px}
+#bracketBox{max-width:100%;overflow:hidden}
+.bwrap{display:flex;gap:12px;overflow-x:auto;padding-bottom:14px;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;max-width:100%}
+.bcol{display:flex;flex-direction:column;width:140px;min-width:140px;max-width:140px;flex:0 0 auto;scroll-snap-align:start}
+.bms{flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:6px}
+.bcol h3{margin:0 0 4px;font-size:11px;color:var(--muted);font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bm{background:var(--panel);border:1px solid var(--line);overflow:hidden}
+.bt{display:block;width:100%;background:none;border:0;border-bottom:1px solid var(--line);color:#fff;padding:8px 10px;text-align:left;font:inherit;font-size:12px;cursor:pointer;min-height:36px;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bt:last-child{border-bottom:0}
+.bt:hover:not(:disabled){background:#ffffff0d}
+.bt:disabled{cursor:default;opacity:1;color:#fff}
+.bt.win{background:#e3263638;font-weight:800;box-shadow:inset 3px 0 var(--red)}
+.bt.empty{color:var(--muted)}
+.champ{align-self:center;width:140px;min-width:140px;max-width:140px;flex:0 0 auto;padding:14px 10px;border:1px solid var(--amber);background:#e3a52b14;text-align:center;font-weight:800;scroll-snap-align:start;overflow:hidden;font-size:13px;word-break:break-word}
+.champ small{display:block;color:var(--amber);font-weight:600;margin-bottom:6px}
+/* Мобильная сетка: раунды списком, без огромной высоты */
+.bmob{display:grid;gap:10px}
+.bmob-round{border:1px solid var(--line);background:var(--panel);overflow:hidden}
+.bmob-round>summary{list-style:none;cursor:pointer;padding:12px 14px;font-weight:800;font-size:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;user-select:none}
+.bmob-round>summary::-webkit-details-marker{display:none}
+.bmob-round>summary:after{content:"▾";color:var(--muted);font-size:12px}
+.bmob-round[open]>summary:after{content:"▴"}
+.bmob-round>summary span{color:var(--muted);font-weight:600;font-size:12px}
+.bmob-list{display:grid;gap:6px;padding:0 10px 10px}
+.bmob .bm{border-radius:0}
+.bmob .bt{min-height:40px;font-size:13px;padding:10px 12px;white-space:normal;overflow:visible;text-overflow:clip;word-break:break-word}
+.bmob-champ{border:1px solid var(--amber);background:#e3a52b14;padding:14px;text-align:center;font-weight:800}
+.bmob-champ small{display:block;color:var(--amber);margin-bottom:4px;font-weight:600}
+/* Нельзя ставить .bdesk{display:block} — класс на том же div, что и .bwrap, и ломает flex-ряд колонок */
+.bwrap.bdesk{display:flex}
+.bmob{display:none}
+@media(max-width:760px){
+  .bwrap.bdesk{display:none!important}
+  .bmob{display:grid}
+}
+@media(max-width:860px){.news{grid-template-columns:1fr}.links{gap:6px}}
+.mob{display:none}
+@media(max-width:760px){.mob{display:flex}}
+dialog.fb[open]{position:fixed;inset:0;margin:auto;height:fit-content;z-index:100;box-shadow:0 0 0 100vmax #000a}
+.rung{grid-template-columns:150px 1fr 150px}
+@media(max-width:760px){.rung{grid-template-columns:1fr 130px}}
+.dlg select,.dlg input[type="datetime-local"],.dlg input[type="date"],.dlg input[type="time"],.dlg input[type="number"]{
+  background:#0b0c0f;border:1px solid var(--line);color:#fff;padding:12px 14px;font:inherit;font-size:15px;
+  color-scheme:dark only;-webkit-color-scheme:dark;accent-color:var(--red);
+}
+.dlg select option,.dlg select optgroup{background:#0b0c0f;color:#fff}
+.dlg input[type="datetime-local"]::-webkit-calendar-picker-indicator{filter:invert(1);opacity:.85;cursor:pointer}
+.dlg input[type="datetime-local"]::-webkit-datetime-edit,
+.dlg input[type="datetime-local"]::-webkit-datetime-edit-fields-wrapper{color:#fff}
+.dlg input[type="datetime-local"]::-webkit-datetime-edit-text{color:#a3a5ad}
+.dlg input[type="datetime-local"]::-webkit-datetime-edit-month-field,
+.dlg input[type="datetime-local"]::-webkit-datetime-edit-day-field,
+.dlg input[type="datetime-local"]::-webkit-datetime-edit-year-field,
+.dlg input[type="datetime-local"]::-webkit-datetime-edit-hour-field,
+.dlg input[type="datetime-local"]::-webkit-datetime-edit-minute-field,
+.dlg input[type="datetime-local"]::-webkit-datetime-edit-ampm-field{color:#fff}
+.setgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(max-width:640px){
+  .setgrid{grid-template-columns:1fr}
+  #edDlg,#inbDlg,#privDlg{width:calc(100% - 16px);max-width:none;margin:8px auto}
+  .dlg{padding:18px 14px;gap:12px}
+  .dlg h2{font-size:22px}
+  .dlg .row{justify-content:stretch}
+  .dlg .row .btn{flex:1 1 auto;min-width:0;text-align:center}
+  .rrgrid{grid-template-columns:1fr}
+  .rrt{font-size:12px;max-width:100%}
+  .rrt th,.rrt td{padding:8px 6px}
+  .wrap{width:min(1240px,calc(100% - 24px))}
+  #bracketBox{margin:0 -4px}
+  .reg .acts{display:flex;flex-wrap:wrap;gap:6px}
+  .reg .acts .linkbtn{min-height:40px}
+}
+.abtns{display:flex;gap:16px;flex-wrap:wrap}
+.regform{max-width:640px;background:var(--panel);border:1px solid var(--line)}
+.sc{font-size:12px;color:var(--amber);padding:4px 12px;background:#e3a52b14;font-weight:800}
+.sc.tp{color:var(--red2);background:#e3263622}
+.rrt{border-collapse:collapse;width:100%;max-width:680px;font-size:14px;margin-bottom:18px}
+.rrt th,.rrt td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line)}
+.rrt th{color:var(--muted);font-size:12px}.rrt tr:first-child td{color:var(--amber);font-weight:800}
+.rrm summary{cursor:pointer;font-weight:800;margin-bottom:12px}
+.rrgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.reg{border:1px solid var(--line);background:#0b0c0f;padding:14px 16px;display:grid;gap:6px;margin-bottom:10px;font-size:13px}
+.reg pre{margin:0;white-space:pre-wrap;font:inherit;color:var(--muted)}
+.reg .acts{display:flex;gap:14px;flex-wrap:wrap}
+.st{font-size:11px;font-weight:800;padding:2px 8px;border:1px solid var(--line)}.st.new{color:var(--amber);border-color:var(--amber)}.st.accepted{color:#5ad07a}.st.rejected{color:#fff;border-color:#fff}
+#inbDlg{width:min(680px,calc(100% - 32px))}
+#privDlg{width:min(600px,calc(100% - 32px))}
+.news article .btn{margin-top:14px}
+.news article .note{margin:10px 0 0}
+.partners{display:flex;flex-wrap:wrap;gap:12px}
+.partners[hidden]{display:none}
+.partner{background:var(--panel);border:1px solid var(--line);padding:18px 28px;font-family:var(--display);font-size:20px;letter-spacing:.5px;transition:border-color .2s}
+a.partner:hover{border-color:var(--red)}
+.cf{color:#5ad07a;border-color:#5ad07a}
+@media(max-width:1320px){
+.links{display:none;position:absolute;top:calc(72px + env(safe-area-inset-top,0px));left:0;right:0;background:#0b0c0f;padding:10px 16px 12px;flex-direction:column;gap:2px;border-bottom:1px solid var(--line)}
+.links a,.links button{padding:0 4px;font-size:14px;min-height:34px;line-height:34px;display:flex;align-items:center;font-weight:600}
+.links.open{display:flex}
+.menu{display:block}
+.mob{display:block}
+/* «Вход» в бургере — красная кнопка */
+.links #loginBtn3.mob{
+  display:flex;align-items:center;justify-content:center;
+  margin-top:8px;min-height:36px;line-height:1.2;padding:8px 14px;
+  background:var(--red,#e32636);color:#fff!important;border:0;border-radius:8px;
+  font-size:14px;font-weight:800;text-decoration:none;text-align:center;
+  text-underline-offset:0;
+}
+.links #loginBtn3.mob:hover{background:var(--red2,#ff4655);color:#fff!important}
+}
+.subh{font-family:var(--display);font-size:28px;margin:0 0 18px;text-transform:uppercase;letter-spacing:.5px}
+.donate{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:16px}
+.pkgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.pkg{background:var(--panel);border:1px solid var(--line);padding:28px;display:flex;flex-direction:column}
+.pkg.top{border-color:var(--amber);background:linear-gradient(160deg,#e3a52b14,var(--panel) 60%)}
+.pkg h4{margin:0;font-size:16px;color:var(--muted);font-weight:800}
+.pkg .price{font-family:var(--display);font-weight:700;font-size:40px;line-height:1.1;margin:8px 0 18px}
+.pkg.top .price{color:var(--amber)}
+.pkg ul{margin:0 0 24px;padding:0;list-style:none;display:grid;gap:10px;flex:1;align-content:start}
+.pkg li{font-size:14px;line-height:1.5;color:#d2d3d7;padding-left:20px;position:relative}
+.pkg li:before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;background:var(--red);clip-path:polygon(0 0,100% 0,100% 70%,70% 100%,0 100%)}
+.pkg .btn{align-self:flex-start}
+.xhair{position:absolute;right:-110px;top:50%;transform:translateY(-50%);width:640px;height:640px;color:var(--red);opacity:.13;pointer-events:none}
+@media(max-width:860px){.xhair{width:420px;height:420px;right:-150px;top:30%}}
+.foot .linkbtn{padding:12px 6px;min-height:44px}
+.dlg label.chk{display:flex;gap:12px;align-items:flex-start;font-size:13px;line-height:1.5}
+.dlg .chk input{width:22px;height:22px;padding:0;flex:none;accent-color:var(--red)}
+.abtns a.linkbtn{color:var(--muted)}
+
+/* === Pro upgrades === */
+.rules-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.rule-card{background:var(--panel);border:1px solid var(--line);padding:24px 26px;position:relative}
+.rule-card h3{margin:0 0 10px;font-size:17px;font-family:var(--display);letter-spacing:.3px}
+.rule-card p,.rule-card ul{margin:0;color:var(--muted);font-size:14px;line-height:1.65}
+.rule-card ul{padding-left:18px}
+.rule-card li{margin-bottom:4px}
+.maps{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.map{background:var(--panel);border:1px solid var(--line);padding:18px 14px;text-align:center;font-family:var(--display);font-size:16px;letter-spacing:1px;transition:border-color .2s,transform .2s}
+.map:hover{border-color:var(--red);transform:translateY(-2px)}
+.map small{display:block;margin-top:6px;font-family:var(--body);font-size:11px;color:var(--muted);letter-spacing:0;font-weight:600}
+.socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.social{display:inline-flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);padding:12px 18px;font-weight:700;font-size:14px;transition:border-color .2s,background .2s}
+.social:hover{border-color:var(--red);background:#1a0e12}
+.countdown{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.cd-box{background:var(--panel);border:1px solid var(--line);min-width:72px;padding:14px 10px;text-align:center}
+.cd-box b{display:block;font-family:var(--display);font-size:28px;line-height:1;color:var(--red2)}
+.cd-box span{font-size:11px;color:var(--muted);font-weight:600;letter-spacing:1px;text-transform:uppercase}
+body.menu-open{overflow:hidden}
+.links.open{display:flex}
+.empty{color:var(--muted);font-size:14px;padding:28px;border:1px dashed var(--line);text-align:center;background:#0c0d10}
+.skeleton{background:linear-gradient(90deg,#111317 25%,#1a1c22 50%,#111317 75%);background-size:200% 100%;animation:sk 1.2s infinite;height:18px;border-radius:2px;margin:8px 0}
+@keyframes sk{to{background-position:-200% 0}}
+.live-badge{display:inline-flex;align-items:center;gap:6px;background:#e3263622;color:var(--red2);font-size:12px;font-weight:800;padding:4px 10px;letter-spacing:.5px}
+.live-badge:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--red2);box-shadow:0 0 8px var(--red2);animation:pulse 1.4s infinite}
+
+[hidden]{display:none!important}
+.admdrop{display:none;position:absolute;top:calc(72px + env(safe-area-inset-top,0px));right:20px;background:#0b0c0f;border:1px solid var(--line);padding:6px 18px}
+.admdrop.open{display:flex}
+.admdrop .linkbtn{font-size:14px;padding:12px 0;white-space:nowrap}
+@media(max-width:1320px){.admdrop{display:none!important}}
+@media(max-width:600px){.facts{grid-template-columns:1fr 1fr}.facts div:last-child{grid-column:1/-1}.facts dd{font-size:30px}}
+
+/* v2.0: notifications, panels, ratings, mobile admin */
+.reg-tab.active{border-color:var(--red)!important;color:#fff;background:#1a0e12}
+.notif-btn{position:relative;background:transparent;border:0;color:#fff;font-size:18px;cursor:pointer;padding:10px 12px;min-width:44px;min-height:44px}
+.notif-badge{position:absolute;top:4px;right:2px;background:var(--red);color:#fff;font-size:11px;font-weight:800;min-width:18px;height:18px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;padding:0 5px}
+.notif-list{max-height:360px;overflow:auto;display:grid;gap:8px}
+.notif-item{background:var(--panel);border:1px solid var(--line);padding:12px 14px;font-size:14px}
+.notif-item.unread{border-color:var(--red)}
+.notif-item time{display:block;font-size:11px;color:var(--muted);margin-top:4px}
+.cap-history,.judge-match{display:grid;gap:8px}
+.judge-match{background:var(--panel);border:1px solid var(--line);padding:14px}
+.judge-match h4{margin:0 0 8px;font-size:15px}
+.roster-row{display:flex;gap:8px;margin-bottom:8px;align-items:center}
+.roster-row input{flex:1;min-width:0}
+.roster-row button{min-width:44px;min-height:44px;padding:8px}
+.rate-table{width:100%;border-collapse:collapse;font-size:14px}
+.rate-table th,.rate-table td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left}
+.rate-table th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.rate-table tr:hover td{background:#14161c}
+.champ-card{background:var(--panel);border:1px solid var(--line);padding:18px 20px;margin-bottom:10px}
+.champ-card strong{color:var(--amber)}
+/* Mobile touch targets */
+@media(max-width:760px){
+  .dlg{padding:20px 16px}
+  .dlg label input,.dlg label select,.dlg label textarea{font-size:16px;min-height:48px;padding:12px}
+  .btn,.btn.secondary{min-height:48px;padding:14px 20px;font-size:16px}
+  #bracketBox{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  body{touch-action:manipulation}
+}
+
+/* v2.5: публичные профили команд и игроков */
+.team-profile-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.team-profile-card{display:flex;align-items:center;gap:12px;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;color:var(--text);cursor:pointer;min-width:0}
+.team-profile-card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.team-profile-card-wrap{display:grid;gap:6px;min-width:0}
+.team-compare-pick{width:100%;border:1px solid var(--line);background:#15171c;color:var(--muted);border-radius:9px;padding:8px 10px;font:inherit;font-size:12px;cursor:pointer}
+.team-compare-pick.selected{border-color:var(--red2);color:#fff;background:#e3263620}
+.compare-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+.compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.compare-card{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--panel);min-width:0}
+.compare-card h3{margin:0 0 12px;overflow-wrap:anywhere}
+.compare-stat{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:13px}
+.compare-stat:last-child{border-bottom:0}
+.achievement-list{display:flex;gap:8px;flex-wrap:wrap}
+.achievement-chip{border:1px solid var(--amber);background:#e3a52b12;color:var(--amber);padding:7px 10px;border-radius:999px;font-size:12px;font-weight:700}
+@media(max-width:560px){.compare-grid{grid-template-columns:1fr}}
+
+.team-profile-logo{width:54px;height:54px;object-fit:cover;border-radius:12px;background:var(--panel2);flex:0 0 54px}
+.team-profile-meta{display:grid;gap:4px;min-width:0}
+.team-profile-meta small,.profile-muted{color:var(--muted)}
+.profile-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
+.profile-stat{padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--panel);text-align:center}
+.profile-stat b{display:block;font-size:20px}
+.profile-roster{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:9px}
+.player-profile-card{padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--panel);text-align:left;color:var(--text);cursor:pointer}
+.player-profile-card:hover{border-color:var(--accent)}
+.player-profile-card b,.player-profile-card small{display:block}
+.player-profile-card small{color:var(--muted);margin-top:4px}
+.profile-match{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
+.profile-match:last-child{border-bottom:0}
+.roster-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.roster-row .wide{grid-column:1/-1}
+@media(max-width:520px){.profile-stats{grid-template-columns:repeat(3,minmax(0,1fr))}.profile-stat{padding:9px 5px}.profile-stat b{font-size:17px}}
+
+.link-btn{background:none;border:0;padding:0;color:var(--red2);font:inherit;text-decoration:underline;cursor:pointer}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsEvent",
+  "name": "MAJOR CSS — турнир по Counter Shot: Source",
+  "description": "Киберспортивный турнир по Counter Shot: Source. 64 команды, single elimination, призовой фонд 100 000 ₽.",
+  "sport": "Counter Shot: Source",
+  "organizer": {
+    "@type": "Organization",
+    "name": "MAJOR CSS",
+    "url": "__ORIGIN__/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "RUB",
+    "availability": "https://schema.org/InStock"
+  },
+  "image": "__ORIGIN__/og-image.png",
+  "url": "__ORIGIN__/"
+}
+</script>
+
+</head>
+<body>
+<noscript><p style="padding:20px;text-align:center">Для работы сайта включите JavaScript.</p></noscript>
+<a class="skip" href="#main">К содержимому</a>
+<header><div class="wrap nav">
+<a class="brand" href="#top" aria-label="MAJOR CSS — наверх"><span class="mark">M</span><span>MAJOR<small>Counter Shot: Source</small></span></a>
+<nav class="links" id="links" aria-label="Разделы"><a href="#prize">Призы</a><a href="#rules">Регламент</a><a href="#maps">Карты</a><a href="#teams">Участники</a><a href="#tournaments">Турниры</a><a href="#bracket">Сетка</a><a href="#ratings">Стендинги</a><a href="#archive">Архив</a><a href="#streams">Трансляции</a><a href="#partners">Партнёры</a><a href="#faq">Вопросы</a><a href="/closed-beta">Closed Beta</a><button class="linkbtn mob" id="loginBtn3" type="button">Вход</button></nav>
+<div class="admdrop" id="admDrop">
+<button class="notif-btn" id="notifBtn" type="button" hidden aria-label="Уведомления">🔔<span class="notif-badge" id="notifBadge" hidden>0</span></button>
+<button class="linkbtn" id="loginBtn" type="button">Вход</button>
+</div>
+<button class="menu" id="menu" aria-label="Открыть меню" aria-expanded="false" aria-controls="links">☰</button>
+</div></header>
+<div class="adminbar collapsed" id="adminbar" hidden>
+<div class="ab-inner">
+  <div class="ab-top">
+    <span class="ab-who"><strong id="who"></strong> · <span id="abNote">просмотр</span></span>
+    <button type="button" class="ab-chip" id="abMode" title="Режим администратора / как видит посетитель" hidden>Админ</button>
+    <button type="button" class="ab-toggle" id="abCollapse" aria-expanded="false" aria-controls="abBody" title="Свернуть / развернуть">▾</button>
+  </div>
+  <div class="ab-body" id="abBody">
+    <div class="ab-grid" id="abGrid">
+      <button type="button" class="ab-btn ab-admin-only" id="inbBtn" hidden>Заявки <b id="inbN"></b></button>
+      <button type="button" class="ab-btn ab-admin-only" id="manageBtn" hidden>Управление</button>
+      <button type="button" class="ab-btn ab-admin-only" id="editBtn" hidden>Редактировать</button>
+      <button type="button" class="ab-btn ab-admin-only" id="tournamentBtn" hidden>Турниры v5.0</button>
+      <button type="button" class="ab-btn ab-admin-only" id="regBtn" hidden>Приём</button>
+      <button type="button" class="ab-btn" id="capBtn" hidden>Моя команда</button>
+      <button type="button" class="ab-btn" id="judgeBtn" hidden>Судейство</button>
+    </div>
+    <div class="ab-sec">
+      <button class="linkbtn ab-admin-only" id="bkBtn" type="button" hidden>Резервная копия</button>
+      <button class="linkbtn" id="pwdBtn" type="button">Сменить пароль</button>
+      <button class="linkbtn" id="twofaBtn" type="button">Двухфакторная защита</button>
+      <button class="linkbtn" id="logout" type="button">Выйти</button>
+    </div>
+  </div>
+</div>
+</div>
+<dialog id="dlg" aria-labelledby="dlgTitle"><form class="dlg" id="loginForm" autocomplete="on">
+<h2 id="dlgTitle">Вход</h2>
+<label>Логин<input id="u" name="username" autocomplete="username" required></label>
+<label>Пароль<input id="pw" name="password" type="password" autocomplete="current-password" maxlength="80" required></label>
+<p class="hint" style="margin-top:-6px"><button class="linkbtn" type="button" id="forgotOpen">Забыли пароль?</button></p>
+<p class="hint" id="resendWrap" style="margin-top:-6px;display:none"><button class="linkbtn" type="button" id="resendVerify">Отправить письмо подтверждения повторно</button></p>
+<label id="lcodeWrap" style="display:none">Код подтверждения<input id="lcode" name="otp" inputmode="text" autocomplete="one-time-code" maxlength="20" placeholder="6 цифр из приложения или резервный код"></label>
+<p class="err" id="err" role="alert"></p>
+<div class="row"><button class="btn secondary" type="button" id="cancel">Отмена</button><button class="btn" type="button" id="loginGo">Войти</button></div>
+</form></dialog>
+<dialog id="forgotDlg"><div class="dlg" style="max-width:420px"><h2>Восстановление пароля</h2><p class="hint">Укажите email, привязанный к аккаунту. Если адрес найден и почтовый сервер настроен, мы отправим одноразовую ссылку на 30 минут.</p><label>Email<input id="forgotEmail" type="email" maxlength="254" autocomplete="email" required></label><p class="err" id="forgotMsg" role="status"></p><div class="row"><button class="btn secondary" type="button" id="forgotCancel">Назад</button><button class="btn" type="button" id="forgotSend">Отправить письмо</button></div></div></dialog>
+<dialog id="resetDlg"><div class="dlg" style="max-width:420px"><h2>Новый пароль</h2><p class="hint">Придумайте новый пароль длиной от 12 до 80 символов.</p><label>Новый пароль<input id="resetPass" type="password" maxlength="80" autocomplete="new-password"></label><label>Повторите пароль<input id="resetPass2" type="password" maxlength="80" autocomplete="new-password"></label><p class="err" id="resetMsg" role="status"></p><div class="row"><button class="btn" type="button" id="resetSave">Сохранить пароль</button></div></div></dialog>
+<dialog id="verifyDlg"><div class="dlg" style="max-width:420px"><h2>Подтверждение email</h2><p class="hint" id="verifyMsg" role="status">Проверяем ссылку…</p><div class="row"><button class="btn" type="button" id="verifyOk">Войти</button></div></div></dialog>
+<dialog id="notifDlg"><div class="dlg" style="max-width:420px"><h2>Уведомления</h2><div id="notifList" class="notif-list"></div>
+<div class="row" style="margin-top:12px"><button class="btn secondary" type="button" id="notifMarkAll">Прочитать все</button><button class="btn" type="button" id="notifClose">Закрыть</button></div></div></dialog>
+<dialog id="tfDlg"><div class="dlg" style="max-width:440px"><h2>Двухфакторная защита</h2><div id="tfBody"></div><p class="err" id="tfMsg" role="status"></p><div class="row" style="margin-top:12px"><button class="btn secondary" type="button" id="tfClose">Закрыть</button></div></div></dialog>
+<dialog id="pwdDlg"><div class="dlg" style="max-width:400px"><h2 id="pwdTitle">Смена пароля</h2>
+<p class="hint" id="pwdHint">Введите текущий и новый пароль (не короче 8 символов).</p>
+<label id="pwdCurWrap">Текущий пароль<input id="pwdCurrent" type="password" maxlength="80" autocomplete="current-password"></label>
+<label>Новый пароль<input id="pwdNew" type="password" maxlength="80" autocomplete="new-password"></label>
+<label>Повтор нового пароля<input id="pwdNew2" type="password" maxlength="80" autocomplete="new-password"></label>
+<p class="err" id="pwdMsg" role="status"></p>
+<div class="row" style="margin-top:12px"><button class="btn secondary" type="button" id="pwdCancel">Отмена</button><button class="btn" type="button" id="pwdGo">Сохранить</button></div>
+</div></dialog>
+<dialog id="capDlg"><div class="dlg" style="max-width:520px"><h2>Моя команда</h2>
+<label>Название<input id="capTeamName" readonly></label>
+<label>Логотип команды
+ <input type="file" id="capLogoFile" accept="image/jpeg,image/png,.jpg,.jpeg,.png" style="margin-top:6px">
+</label>
+<input type="hidden" id="capLogo">
+<div id="capLogoPrev" style="margin:8px 0;min-height:40px"></div>
+<p class="hint" id="capLogoOk" hidden style="color:#5ad07a;margin:0">✓ Фото загружено</p>
+<h3 style="margin:14px 0 8px;font-size:16px">Состав (до 12)</h3>
+<div id="capRoster"></div>
+<button class="btn secondary" type="button" id="capAddPlayer" style="margin:8px 0">+ Игрок</button>
+<div class="row" style="margin-top:12px;flex-wrap:wrap;gap:8px">
+<button class="btn" type="button" id="capSave">Сохранить</button>
+<button class="btn secondary" type="button" id="capInvite">Ссылка-инвайт</button>
+<button class="btn secondary" type="button" id="capClose">Закрыть</button>
+</div>
+<p class="hint" id="capInviteOut" hidden></p>
+<h3 style="margin:18px 0 8px;font-size:16px">История матчей</h3>
+<div class="row" style="gap:8px;flex-wrap:wrap;margin-bottom:10px">
+ <input id="capHistSearch" placeholder="Поиск соперника" aria-label="Поиск соперника" style="flex:1;min-width:140px">
+ <select id="capHistRound" aria-label="Фильтр по раунду" style="flex:1;min-width:120px"><option value="">Все раунды</option></select>
+ <select id="capHistOutcome" aria-label="Фильтр по результату" style="flex:1;min-width:120px"><option value="">Все результаты</option><option value="win">Победы</option><option value="loss">Поражения</option></select>
+</div>
+<div id="capHistory" class="cap-history"></div>
+</div></dialog>
+
+<dialog id="teamProfileDlg"><div class="dlg" style="max-width:680px">
+ <div class="row" style="justify-content:space-between;align-items:center"><h2 id="tpName">Команда</h2><button class="linkbtn" id="tpClose" type="button">Закрыть</button></div>
+ <div id="tpBody"></div>
+</div></dialog>
+<dialog id="teamCompareDlg"><div class="dlg" style="max-width:820px;width:min(820px,94vw)"><div class="row" style="justify-content:space-between;align-items:center"><h2>Сравнение команд</h2><button class="linkbtn" type="button" id="teamCompareClose">Закрыть</button></div><div id="teamCompareBody"></div></div></dialog>
+<dialog id="captainProfileDlg"><div class="dlg" style="max-width:560px"><div class="row" style="justify-content:space-between;align-items:center"><h2 id="captainProfileTitle">Профиль капитана</h2><button class="linkbtn" type="button" id="captainProfileClose">Закрыть</button></div><div id="captainProfileBody"></div></div></dialog>
+<dialog id="playerProfileDlg"><div class="dlg" style="max-width:480px">
+ <div class="row" style="justify-content:space-between;align-items:center"><h2 id="ppName">Игрок</h2><button class="linkbtn" id="ppClose" type="button">Закрыть</button></div>
+ <div id="ppBody"></div>
+</div></dialog>
+<dialog id="judgeDlg"><div class="dlg" style="max-width:560px"><h2>Судейство</h2><div id="judgeList"></div>
+<div class="row" style="margin-top:12px"><button class="btn secondary" type="button" id="judgeClose">Закрыть</button></div></div></dialog>
+
+<dialog id="manageDlg"><div class="dlg" style="max-width:620px">
+<h2>Управление турниром</h2>
+<details open style="margin-bottom:14px"><summary style="cursor:pointer;font-weight:700;margin-bottom:8px">Сетка и матчи</summary>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+<button class="btn secondary" type="button" id="mgSync">Синхронизировать сетку → матчи</button>
+<button class="btn secondary" type="button" id="mgShuffle" title="Случайный порядок команд, результаты сбрасываются">Перемешать (жеребьёвка)</button>
+<a class="btn secondary" id="mgExportM" href="/api/export/matches.csv" style="text-decoration:none;display:inline-flex;align-items:center">CSV матчи</a>
+<a class="btn secondary" id="mgExportS" href="/api/export/standings.csv" style="text-decoration:none;display:inline-flex;align-items:center">CSV стендинги</a>
+</div>
+<label>Дисквалификация (название команды)<input id="mgDqTeam" maxlength="60" placeholder="Точное название"></label>
+<button class="btn secondary" type="button" id="mgDq" style="margin-bottom:10px">Дискв. + walkover</button>
+<div id="mgMatches" class="cap-history"></div>
+</details>
+<details style="margin-bottom:14px"><summary style="cursor:pointer;font-weight:700;margin-bottom:8px">MVP и чемпион</summary>
+<label>MVP (имя игрока)<input id="mgMvp" maxlength="60"></label>
+<label>Команда MVP<input id="mgMvpTeam" maxlength="60"></label>
+<label>Заметка MVP<input id="mgMvpNote" maxlength="200"></label>
+<label>Чемпион (название команды)<input id="mgChamp" maxlength="60"></label>
+<label>Заметка о чемпионе<input id="mgChampNote" maxlength="200"></label>
+<button class="btn" type="button" id="mgSaveMvp" style="margin-top:8px">Сохранить MVP / чемпиона</button>
+</details>
+<details style="margin-bottom:14px"><summary style="cursor:pointer;font-weight:700;margin-bottom:8px">Архив</summary>
+<label>Заголовок записи<input id="mgArchTitle" maxlength="120"></label>
+<label>Текст<textarea id="mgArchText" rows="3" maxlength="600"></textarea></label>
+<button class="btn" type="button" id="mgSaveArch" style="margin-top:8px">Добавить в архив</button>
+</details>
+<details style="margin-bottom:14px" open><summary style="cursor:pointer;font-weight:700;margin-bottom:8px">Аккаунты администраторов</summary>
+<div id="mgUsersList" class="cap-history" style="max-height:220px;overflow:auto;font-size:13px;margin-bottom:12px"></div>
+<button class="btn secondary" type="button" id="mgUsersLoad" style="margin-bottom:12px">Обновить список</button>
+<details style="margin-bottom:8px"><summary style="cursor:pointer;font-weight:600;margin-bottom:6px">Создать пользователя</summary>
+<label>Логин<input id="mgUserLogin" maxlength="40" autocomplete="off"></label>
+<label>Email для восстановления (необязательно)<input id="mgUserEmail" type="email" maxlength="254" autocomplete="email"></label>
+<label>Пароль <span class="hint">(не нужен, если задаст сам)</span><input id="mgUserPass" type="password" maxlength="80" autocomplete="new-password"></label>
+<label class="row" style="gap:8px;align-items:center;margin:8px 0"><input type="checkbox" id="mgUserSelfSet" checked style="width:auto"> Пароль задаст сам при первом входе</label>
+<label>Роль<select id="mgUserRole">
+<option value="owner">Владелец MAJOR</option>
+<option value="deputy_owner">Заместитель владельца</option>
+<option value="chief_admin">Главный администратор</option>
+<option value="admin">Администратор</option>
+<option value="senior_judge">Старший судья</option>
+<option value="judge" selected>Судья матчей</option>
+<option value="chief_coordinator">Главный координатор</option>
+<option value="coordinator">Координатор</option>
+<option value="senior_manager">Старший менеджер</option>
+<option value="team_manager">Менеджер команд</option>
+<option value="chief_appeals">Главный специалист (апелляции)</option>
+<option value="appeals">Специалист по апелляции</option>
+<option value="media_head">Руководитель медиа</option>
+<option value="stream_host">Ведущий трансляции</option>
+<option value="commentator">Комментатор</option>
+<option value="designer">Дизайнер</option>
+<option value="video_editor">Видеомонтажёр</option>
+<option value="pr_manager">PR-менеджер</option>
+<option value="captain">Капитан команды</option>
+</select></label>
+<button class="btn" type="button" id="mgCreateUser" style="margin-top:8px">Создать</button>
+</details>
+</details>
+<details style="margin-bottom:14px"><summary style="cursor:pointer;font-weight:700;margin-bottom:8px">Журнал действий</summary>
+<p class="hint" style="margin:0 0 8px">Кто вошёл, создал аккаунт, изменил результат или настройки. У каждого события — логин, роль, дата и время.</p>
+<button class="btn secondary" type="button" id="mgLogsLoad" style="margin-bottom:8px">Обновить журнал</button>
+<div id="mgLogs" class="cap-history" style="max-height:280px;overflow:auto;font-size:13px"></div>
+</details>
+<p class="err" id="mgMsg" role="status"></p>
+<div class="row" style="margin-top:12px"><button class="btn secondary" type="button" id="manageClose">Закрыть</button></div>
+</div></dialog>
+
+<main id="main">
+<div id="top"></div>
+<section class="hero" style="padding:0"><svg class="xhair" viewBox="0 0 400 400" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="90" stroke-dasharray="6 10"/><path d="M200 10v110M200 280v110M10 200h110M280 200h110"/><circle cx="200" cy="200" r="4" fill="currentColor"/></svg><div class="wrap">
+<div>
+<div class="eyebrow hero-load">Counter Shot: Source · Официальный турнир</div>
+<h1 class="hero-load">This is <span>Major.</span></h1>
+<p class="subtitle hero-load"><span data-t="teams">64 команды</span>, одна сетка, один чемпион. Турнир, где проверяют характер, командную игру и хладнокровие.</p>
+<div class="hero-actions hero-load"><a class="btn" href="#register">Подать заявку</a><a class="btn secondary" href="#format">Изучить формат</a></div>
+</div>
+<dl class="facts hero-load">
+<div><dt>Команд в сетке</dt><dd data-t="size">64</dd></div>
+<div><dt>Призовой фонд</dt><dd>100 000 ₽</dd></div>
+<div><dt>Формат</dt><dd data-t="fmt">Single Elimination</dd></div>
+</dl>
+</div></section>
+
+<section id="about"><div class="wrap"><div class="section-head"><h2>Больше, чем турнир</h2><p>MAJOR CSS — главный турнир сезона по Counter Shot: Source. Здесь важен каждый раунд и каждая ошибка.</p></div>
+<div class="about-grid">
+<article class="feature"><h3>История создаётся командами</h3><p>Турнир собирает составы разного уровня — от новых коллективов до опытных команд. У каждой команды есть шанс дойти до финала.</p></article>
+<article class="feature"><h3>Цена одной ошибки</h3><p>Формат на выбывание не прощает ошибок. Победа — дальше. Поражение — конец пути.</p></article>
+</div></div></section>
+
+<section id="news" style="padding-top:0"><div class="wrap"><div class="section-head"><h2>Новости</h2><p>Официальные объявления организаторов.</p></div><div class="news" id="newsList"></div></div></section>
+
+<section id="prize" style="padding-top:0"><div class="wrap"><div class="section-head"><h2>Призовой фонд</h2></div>
+<div class="prize"><div><strong>100 000 ₽</strong><p>Общий призовой фонд турнира</p></div><div class="prize-mark" aria-hidden="true">₽</div></div>
+<div class="donate"><a class="btn" id="donateBtn" href="https://t.me/Aleksus_06" target="_blank" rel="noopener noreferrer">Поддержать призовой фонд ↗</a><span class="note" style="margin:0">Помогите увеличить призовой фонд турнира.</span></div>
+<ul class="prizelist" id="prizeList"></ul><p class="note" id="prizeNote">Предварительное распределение указано выше. Окончательное — до старта сетки.</p></div></section>
+
+<section id="format" style="padding-top:0"><div class="wrap"><div class="section-head"><h2>Формат турнира</h2><p>Single Elimination. Каждый матч отсеивает половину команд. После шести раундов остаётся один чемпион.</p></div>
+<ol class="ladder" id="ladder" aria-label="Раунды турнира"></ol>
+<p class="note" id="ladderNote"></p>
+<div class="format-grid">
+<article class="format-card"><div class="num">1 · Старт</div><h3 data-t="teams">64 команды</h3><p>Стартовая сетка турнира. Каждая команда начинает путь с первого раунда.</p></article>
+<article class="format-card"><div class="num">2 · Игра</div><h3 data-t="fmt">Single Elimination</h3><p data-t="fmtDesc">Матчи на выбывание: победитель проходит в следующий раунд.</p></article>
+<article class="format-card"><div class="num">3 · Финал</div><h3>Один чемпион</h3><p>Команды проходят сетку до решающего матча за титул MAJOR.</p></article>
+</div></div></section>
+
+
+<section id="rules"><div class="wrap">
+<div class="section-head"><h2>Регламент</h2><p>Ключевые правила турнира. Полный регламент капитаны получают после подтверждения участия.</p></div>
+<div class="rules-grid" id="rulesList"></div>
+</div></section>
+
+<section id="maps"><div class="wrap">
+<div class="section-head"><h2>Маппул</h2><p>Карты, на которых пройдёт турнир. Список утверждают организаторы.</p></div>
+<div class="maps" id="mapList"></div>
+<p class="note" id="mapsNote" style="margin-top:16px" hidden></p>
+</div></section>
+
+<section id="schedule" style="padding-top:0"><div class="wrap"><div class="section-head"><h2>Расписание</h2><p>Даты появятся здесь, как только организаторы их утвердят.</p></div><ol class="sched" id="schedList"></ol></div></section>
+
+<section id="teams" style="padding-top:0"><div class="wrap"><div class="section-head"><h2>Участники</h2><p id="teamCount"></p></div><div class="compare-toolbar" id="teamCompareToolbar" hidden><span id="teamCompareHint" class="note" style="margin:0">Выберите две команды для сравнения.</span><button class="btn secondary" id="teamCompareOpen" type="button" disabled>Сравнить команды (0/2)</button></div><div class="teams" id="teamList"></div>
+<div class="notice" id="applyNote" style="margin-top:16px" hidden><div><strong>Хотите принять участие?</strong><br><span id="applyTxt">Заполните форму заявки ниже. После подачи капитан сразу получит ссылку для подтверждения участия.</span></div><a class="btn" id="applyBtn" href="#register">Подать заявку</a></div></div></section>
+
+<section id="tournaments" style="padding-top:0"><div class="wrap"><div class="section-head"><h2>Турниры платформы</h2><p>Отдельные соревнования MAJOR CSS: собственные составы, форматы, матчи и результаты.</p></div><div id="platformStats" class="profile-stats" style="margin:0 0 18px"><div class="profile-stat"><b>—</b><small>Турниры</small></div><div class="profile-stat"><b>—</b><small>Команды</small></div><div class="profile-stat"><b>—</b><small>Матчи</small></div></div><div id="tournamentList" class="format-grid"><p class="empty">Загрузка турниров…</p></div></div></section>
+
+<section id="register" style="padding-top:0"><div class="wrap"><div class="section-head"><h2>Заявка на участие</h2><p>Можно подать быструю заявку или сразу создать аккаунт капитана — тогда вы сможете управлять составом, логотипом и смотреть историю матчей с телефона.</p></div>
+<div class="notice" id="regClosed" hidden><div><strong>Приём заявок</strong><br><span></span></div></div>
+<p class="note" id="regInfo" style="margin:0 0 14px"></p>
+<div class="notice" id="regDone" hidden style="flex-direction:column;align-items:stretch"><div><strong id="rdTitle"></strong><br><span id="rdText"></span></div><div style="display:flex;gap:10px;flex-wrap:wrap"><input id="rdLink" readonly aria-label="Ссылка подтверждения" style="flex:1;min-width:240px;background:#0b0c0f;border:1px solid var(--line);color:#fff;padding:12px 14px;font:inherit;font-size:14px"><button class="btn secondary" id="rdCopy" type="button">Копировать</button></div></div>
+
+<div class="reg-tabs" id="regTabs" style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap">
+<button type="button" class="btn secondary reg-tab active" data-tab="quick" id="tabQuick">Быстрая заявка</button>
+<button type="button" class="btn secondary reg-tab" data-tab="captain" id="tabCaptain">Аккаунт капитана</button>
+</div>
+
+<div class="regform dlg" id="regForm">
+<label>Название команды<input id="rTeam" maxlength="40" autocomplete="off"></label>
+<label>Капитан (имя или ник)<input id="rCap" maxlength="60" autocomplete="off"></label>
+<label>Контакт (Telegram, Discord и т.п.)<input id="rContact" maxlength="80" autocomplete="off" placeholder="@nickname или Discord#1234"></label>
+<label>Состав команды (по одному игроку в строке)<textarea id="rRoster" rows="5" maxlength="600"></textarea></label>
+<input id="rWeb" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+<label class="chk"><input type="checkbox" id="rOk"><span>Согласен на обработку персональных данных согласно <a href="/privacy" target="_blank" rel="noopener" style="color:var(--red2);text-decoration:underline">Политике конфиденциальности</a> и подтверждаю, что игроки из состава знают о подаче заявки.</span></label>
+<label class="chk"><input type="checkbox" id="rTerms"><span>Принимаю <a href="/terms" target="_blank" rel="noopener" style="color:var(--red2);text-decoration:underline">Пользовательское соглашение</a>.</span></label>
+<p class="err" id="rMsg" role="status"></p>
+<div class="row"><button class="btn" type="button" id="rGo">Отправить заявку</button></div>
+</div>
+
+<div class="regform dlg" id="capRegForm" hidden>
+<input id="crWeb" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+<p class="note" style="margin:0 0 12px">Создаётся логин капитана + команда + заявка. После регистрации войдите через «Вход».</p>
+<label>Логин (для входа)<input id="crLogin" maxlength="40" autocomplete="username" placeholder="например team_alpha"></label>
+<label>Пароль (от 8 символов)<input id="crPass" type="password" maxlength="80" autocomplete="new-password"></label>
+<label>Имя / ник капитана<input id="crName" maxlength="60" autocomplete="nickname"></label>
+<label>Контакт (Telegram, Discord)<input id="crContact" maxlength="80" placeholder="@nickname"></label>
+<label>Email для восстановления пароля<input id="crEmail" type="email" maxlength="254" autocomplete="email" required placeholder="name@example.com"></label>
+<label>Название команды<input id="crTeam" maxlength="40"></label>
+<label>Код приглашения Closed Beta<input id="crInvite" maxlength="100" autocomplete="off" required placeholder="Введите код, полученный от организатора"></label>
+<label class="chk"><input type="checkbox" id="crOk"><span>Согласен на обработку персональных данных согласно <a href="/privacy" target="_blank" rel="noopener" style="color:var(--red2);text-decoration:underline">Политике конфиденциальности</a>.</span></label>
+<label class="chk"><input type="checkbox" id="crTerms"><span>Принимаю <a href="/terms" target="_blank" rel="noopener" style="color:var(--red2);text-decoration:underline">Пользовательское соглашение</a>.</span></label>
+<p class="err" id="crMsg" role="status"></p>
+<div class="row"><button class="btn" type="button" id="crGo">Создать аккаунт и заявку</button></div>
+</div>
+</div></section>
+
+<section id="bracket" style="padding-top:0"><div class="wrap"><div class="section-head"><h2>Сетка MAJOR</h2><div class="status"><span class="dot" aria-hidden="true"></span>Обновляется по мере публикации результатов</div></div>
+<div id="bracketBox"></div></div></section>
+
+<section id="ratings" style="padding-top:0"><div class="wrap"><div class="section-head"><h2>Стендинги</h2><p>Победы и поражения по результатам матчей турнира (без отдельного Elo).</p></div>
+<div id="rateBox"><table class="rate-table"><thead><tr><th>#</th><th>Команда</th><th>W</th><th>L</th><th>Очки</th></tr></thead><tbody id="rateBody"><tr><td colspan="5" class="empty">Загрузка…</td></tr></tbody></table></div>
+</div></section>
+
+<section id="archive" style="padding-top:0"><div class="wrap"><div class="section-head"><h2>Архив и чемпионы</h2><p>История MAJOR и MVP.</p></div>
+<div id="mvpBox" class="champ-card" hidden></div>
+<div id="champList"></div>
+<div id="archList" style="margin-top:20px"></div>
+</div></section>
+
+<section id="streams" style="padding-top:0"><div class="wrap"><div class="section-head"><h2>Трансляции</h2><p>Где смотреть матчи MAJOR.</p></div><div class="news" id="streamList"></div></div></section>
+
+<section id="partners" style="padding-top:0"><div class="wrap"><div class="section-head"><h2>Партнёры</h2><p>Те, кто помогает проводить турнир.</p></div><div class="partners" id="partnerList"></div>
+<div id="pkgWrap" style="margin-top:44px"><h3 class="subh">Пакеты для партнёров</h3><div class="pkgs" id="pkgList"></div></div>
+<div class="notice" style="margin-top:20px"><div><strong>Нужен индивидуальный вариант?</strong><br>Напишите организатору в Telegram, обсудим условия.</div><a class="btn" href="https://t.me/Aleksus_06" target="_blank" rel="noopener">Стать партнёром ↗</a></div></div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap"><div class="section-head"><h2>Частые вопросы</h2></div><div class="faq">
+<details><summary>Сколько команд участвует?</summary><p>Планируемый масштаб турнира — <span data-t="teams">64 команды</span>.</p></details>
+<details><summary>Как устроен формат турнира?</summary><p data-t="fmtFaq">Система на выбывание: проигравшая команда покидает турнир, победившая играет дальше, пока не определится чемпион.</p></details>
+<details><summary>Какой формат матчей?</summary><p data-t="boFaq"></p></details>
+<details><summary>Как узнать новости и расписание?</summary><p>Все официальные объявления, сетка и расписание публикуются на этой странице.</p></details>
+<details><summary>Куда обращаться по вопросам?</summary><p>По организационным вопросам напишите представителю проекта: <a href="https://t.me/Aleksus_06" target="_blank" rel="noopener">@Aleksus_06</a>.</p></details>
+</div></div></section>
+
+</main>
+
+<footer><div class="wrap foot">
+<div>
+<strong>MAJOR CSS</strong><br>
+<span style="color:var(--muted)">Counter Shot: Source (DEVI)</span>
+<div class="socials" style="margin-top:14px">
+<a class="social" href="https://t.me/Aleksus_06" target="_blank" rel="noopener noreferrer">Telegram ↗</a>
+</div>
+</div>
+<div style="max-width:280px;line-height:1.6">
+© 2026 MAJOR CSS<br>
+Официальная страница турнира<br>
+<a href="#rules" style="color:var(--red2)">Регламент</a> · <a href="/terms" style="color:var(--red2)">Пользовательское соглашение</a> · <a href="/privacy" style="color:var(--red2)">Политика конфиденциальности</a>
+</div>
+</div></footer>
+
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('links');
+const setMenu=o=>{links.classList.toggle('open',o);$('admDrop').classList.toggle('open',o);menu.setAttribute('aria-expanded',o);menu.setAttribute('aria-label',o?'Закрыть меню':'Открыть меню');document.body.classList.toggle('menu-open',o)};
+menu.addEventListener('click',()=>setMenu(!links.classList.contains('open')));
+links.querySelectorAll('a,button').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+document.addEventListener('click',e=>{if(!e.target.closest('header'))setMenu(false)});
+if('IntersectionObserver' in window){
+  const ladder=document.getElementById('ladder');
+  new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){ladder.classList.add('in');o.disconnect()}}),{threshold:.3}).observe(ladder);
+  const map={};links.querySelectorAll('a').forEach(a=>map[a.getAttribute('href').slice(1)]=a);
+  const spy=new IntersectionObserver(es=>es.forEach(e=>{const a=map[e.target.id];if(a&&e.isIntersecting){Object.values(map).forEach(x=>x.classList.remove('active'));a.classList.add('active')}}),{rootMargin:'-45% 0px -50% 0px'});
+  Object.keys(map).forEach(id=>{const s=document.getElementById(id);if(s)spy.observe(s)});
+}else{document.getElementById('ladder').classList.add('in')}
+</script>
+<dialog id="edDlg" aria-labelledby="edTitle"><form class="dlg" id="edForm">
+<h2 id="edTitle">Данные сайта</h2>
+<div class="setgrid">
+<label>Приём заявок<select id="edRegOpen"><option value="1">Открыт</option><option value="0">Закрыт</option></select></label>
+<label>Макс. число заявок (0 — без лимита)<input id="edRegMax" type="number" min="0" max="100000"></label>
+<label>Закрыть приём автоматически (ДД.ММ.ГГГГ ЧЧ:ММ)<input id="edRegUntil" type="text" inputmode="numeric" autocomplete="off" placeholder="07.11.2026 18:00" maxlength="16"></label>
+<label>Размер сетки<select id="edSize"><option>8</option><option>16</option><option>32</option><option>64</option></select></label>
+<label>Формат турнира<select id="edFmt"><option value="single">Single Elimination</option><option value="roundrobin">Round Robin (8 и 16 команд)</option></select></label>
+<label>Матчи (BO)<select id="edBo"><option value="1">BO1</option><option value="3">BO3</option><option value="5">BO5</option></select></label>
+<label>Полуфинал<select id="edBoSemi"><option value="1">BO1</option><option value="3">BO3</option><option value="5">BO5</option></select></label>
+<label>Финал<select id="edBoFinal"><option value="1">BO1</option><option value="3">BO3</option><option value="5">BO5</option></select></label>
+</div>
+<label>Карты турнира (по одной в строке: Название | Примечание)<textarea id="edMaps" rows="4" placeholder="Название карты | Примечание (необязательно)"></textarea></label>
+<label>Как выбираются карты (необязательно)<input id="edMapsNote" maxlength="200"></label>
+<p class="hint" style="margin:0">Приём заявок всегда <strong style="color:#fff">автоматический</strong>: свободное место в сетке занимает следующая команда из очереди, подтверждение капитану писать не нужно.</p>
+<label>Организатор (для политики конфиденциальности)<input id="edPrivOrg" maxlength="120"></label>
+<label>Контакт по вопросам данных<input id="edPrivContact" maxlength="120"></label>
+<label>Срок хранения данных<textarea id="edPrivKeep" rows="2" maxlength="300"></textarea></label>
+<label>Новости (одна в строке: Заголовок | Текст)<textarea id="edNews" rows="4"></textarea></label>
+<label>Призовые места (Место | Сумма)<textarea id="edPrizes" rows="3"></textarea></label>
+<label>Расписание (Этап | Когда)<textarea id="edSched" rows="4"></textarea></label>
+<label>Трансляции (Название | Ссылка | Когда)<textarea id="edStreams" rows="3"></textarea></label>
+<label>Партнёры (Название | Ссылка)<textarea id="edPartners" rows="3"></textarea></label>
+<label>Пакеты для партнёров (Название | Цена | Что входит, через «;»)<textarea id="edPkgs" rows="5"></textarea></label>
+<label>Ссылка для поддержки призового фонда (DonationAlerts и т.п.; пусто — кнопка ведёт к организатору)<input id="edDonate" placeholder="https://"></label>
+<label>Команды (по одной в строке, до 64)<textarea id="edTeams" rows="6"></textarea></label>
+<label>Чёрный список команд (Название | Причина). Эти команды не смогут подавать заявки и участвовать в мажорах<textarea id="edBlacklist" rows="4" placeholder="Cheaters United | Использование софтов&#10;Toxic Squad | Многократные нарушения"></textarea></label>
+<label>Регламент (Заголовок | Текст). Отображается в блоке «Регламент» на главной<textarea id="edRules" rows="6" placeholder="1. Формат | Single Elimination. Поражение = вылет.&#10;2. Состав | Основной ростер — 5 игроков..."></textarea></label>
+<p class="hint" id="edHint">Изменения сохраняются как черновик в этом браузере. Чтобы увидели все посетители, нажмите «Скачать JSON» и вставьте его в файл сайта вместо содержимого блока <code>siteData</code>.</p>
+<div class="row"><button class="btn secondary" type="button" id="edReset">Сбросить черновик</button><button class="btn secondary" type="button" id="edDl">Скачать JSON</button><button class="btn secondary" type="button" id="edClose">Закрыть</button><button class="btn" type="button" id="edSave">Сохранить</button></div>
+</form></dialog>
+<dialog id="inbDlg" aria-labelledby="inbTitle"><div class="dlg"><h2 id="inbTitle">Заявки на участие</h2><div id="inbList"></div><div class="row"><button class="btn secondary" type="button" id="inbPurge">Удалить все заявки</button><button class="btn secondary" type="button" id="inbClose">Закрыть</button></div></div></dialog>
+<dialog id="cfDlg" aria-labelledby="cfTitle"><div class="dlg"><h2 id="cfTitle">Подтверждение участия</h2><p id="cfTxt"></p><p class="err" id="cfMsg"></p><div class="row"><button class="btn secondary" type="button" id="cfNo">Закрыть</button><button class="btn" type="button" id="cfYes">Подтверждаю</button></div></div></dialog>
+<dialog id="msDlg" aria-labelledby="msTitle"><div class="dlg">
+<h2 id="msTitle">Результат матча</h2>
+<p id="msInfo" style="margin:0;font-size:14px;line-height:1.5;color:var(--muted)"></p>
+<label>Счёт (например 2:1)<input id="msScore" maxlength="12" placeholder="2:1" autocomplete="off"></label>
+<p class="hint" style="margin:0">Или поставьте техническое поражение сопернику — победитель пройдёт дальше без счёта.</p>
+<div class="row" style="justify-content:stretch;gap:8px">
+<button class="btn secondary" type="button" id="msCancel">Отмена</button>
+<button class="btn secondary" type="button" id="msTP" style="border-color:var(--red2);color:var(--red2)">Тех. поражение</button>
+<button class="btn" type="button" id="msOk">Сохранить</button>
+</div>
+</div></dialog>
+<dialog id="tournamentViewDlg"><div class="dlg" style="max-width:900px;width:min(900px,94vw)"><h2 id="tvTitle">Турнир</h2><div id="tvBody"></div><div class="row" style="margin-top:16px"><button class="btn secondary" id="tvClose" type="button">Закрыть</button></div></div></dialog>
+<dialog id="playerStatsDlg"><div class="dlg" style="max-width:760px;width:min(760px,94vw)"><h2 id="playerProfileTitle">Профиль игрока</h2><div id="playerProfileBody"></div><div class="row"><button class="btn secondary" type="button" id="playerProfileClose">Закрыть</button></div></div></dialog>
+<dialog id="playerLeaderboardDlg"><div class="dlg" style="max-width:800px;width:min(800px,94vw)"><h2>Общий рейтинг игроков</h2><div id="playerLeaderboardBody"></div><div class="row"><button class="btn secondary" type="button" id="playerLeaderboardClose">Закрыть</button></div></div></dialog>
+<dialog id="tournamentDlg"><div class="dlg" style="max-width:760px;width:min(760px,94vw)">
+<h2>Управление турнирами</h2>
+<p class="hint">Создайте турнир, добавьте команды списком (по одной на строку), затем сформируйте матчи. Старый основной MAJOR и его данные остаются нетронутыми.</p>
+<label>Название турнира<input id="tnName" maxlength="80" placeholder="Например, MAJOR CSS — Winter Cup"></label>
+<div class="grid2" style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+<label>Формат<select id="tnFormat"><option value="single">Single Elimination</option><option value="roundrobin">Round Robin</option></select></label>
+<label>Лимит команд<select id="tnSize"><option>8</option><option>16</option><option>32</option><option>64</option></select></label>
+</div>
+<label>Серия матчей<select id="tnBo"><option value="1">BO1</option><option value="3">BO3</option><option value="5">BO5</option></select></label>
+<div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn" id="tnCreate" type="button">Создать турнир</button><button class="btn secondary" id="tnClose" type="button">Закрыть</button></div>
+<hr style="border-color:var(--line);margin:18px 0">
+<div class="row" style="justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h3 style="margin:0">Выбранный турнир: <span id="tnSelected">не выбран</span></h3>
+<button class="btn secondary" id="tnExportBtn" type="button" hidden>Скачать отчёт CSV</button></div>
+<label>Команды (по одной в строке)<textarea id="tnTeams" rows="5" placeholder="WhWa&#10;LUNA&#10;МЯСО&#10;DIE"></textarea></label>
+<div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn secondary" id="tnAddTeams" type="button">Добавить команды</button><button class="btn" id="tnGenerate" type="button">Сформировать матчи</button></div>
+<p id="tnMsg" class="hint" aria-live="polite"></p><div id="tnManageList"></div><div id="tnRequests" style="margin-top:14px"></div>
+</div></dialog>
+<script type="application/json" id="siteData">{"news": [{"title": "Открыт приём заявок на MAJOR CSS", "text": "Команды подают заявки только через форму на сайте. При свободном месте заявка принимается автоматически — дополнительно подтверждать участие и писать капитанам не нужно. Следите за новостями."}, {"title": "Призовой фонд — 100 000 ₽", "text": "Общий призовой фонд турнира составляет 100 000 рублей. Точное распределение по местам будет опубликовано до старта сетки."}], "prizes": [{"place": "1 место", "sum": "100 000 ₽"}], "schedule": [{"stage": "Приём заявок", "when": "Открыт"}, {"stage": "Закрытие регистрации", "when": "Будет объявлено"}, {"stage": "Публикация сетки", "when": "После подтверждения участников"}, {"stage": "Старт турнира", "when": "Будет объявлено"}, {"stage": "Финал", "when": "Будет объявлено"}], "teams": [], "streams": [], "partners": [], "packages": [{"name": "Бронзовый", "price": "3 000 ₽", "perks": "Логотип в разделе «Партнёры»\nУпоминание в новостях турнира"}, {"name": "Серебряный", "price": "7 000 ₽", "perks": "Всё из «Бронзового»\nУпоминание на трансляциях\nСсылка или промокод для игроков"}, {"name": "Золотой", "price": "15 000 ₽", "perks": "Всё из «Серебряного»\nНазвание финала или приза («при поддержке …»)\nПервое место среди партнёров"}], "donateUrl": "https://t.me/Aleksus_06", "cfg": {"size": 64, "format": "single", "bo": 1, "boSemi": 3, "boFinal": 3}, "results": {}, "maps": [], "mapsNote": "", "regAuto": true, "checkinUntil": "", "privOrg": "Организатор турнира MAJOR CSS", "privContact": "Telegram: @Aleksus_06", "privRetention": "Данные хранятся до завершения турнира. После завершения организаторы удаляют заявки; удалить данные раньше можно по запросу."}</script>
+<script>
+/* Вход админов. ВАЖНО: это проверка на стороне браузера — она скрывает интерфейс, но не защищает данные.
+   Для настоящей защиты нужен серверный вход. Хранятся только соли и хэши, паролей в коде нет. */
+const SALT="0a06588e2d46623e";
+const ADMINS={"admin":"843bcde806b2575aaa46d90ee8231011a1a7172af0d2e7aa6290bd3d2e1d9757"}; /* логин: SHA-256(соль:логин:пароль) */
+const $=id=>document.getElementById(id),dlg=$('dlg');
+function sha256js(str){
+ const rr=(v,a)=>(v>>>a)|(v<<(32-a)),B=[...new TextEncoder().encode(str)],L=B.length*8;
+ B.push(128);while(B.length%64!==56)B.push(0);
+ B.push(0,0,0,0,(L>>>24)&255,(L>>>16)&255,(L>>>8)&255,L&255);
+ const K=[],H=[];
+ for(let n=2;K.length<64;n++){let pr=true;for(let d=2;d*d<=n;d++)if(n%d===0){pr=false;break}
+  if(pr){if(H.length<8)H.push((Math.pow(n,.5)%1)*4294967296|0);K.push((Math.pow(n,1/3)%1)*4294967296|0)}}
+ for(let o=0;o<B.length;o+=64){const w=[];
+  for(let i=0;i<64;i++){if(i<16)w[i]=(B[o+i*4]<<24)|(B[o+i*4+1]<<16)|(B[o+i*4+2]<<8)|B[o+i*4+3];
+   else{const a=w[i-15],b=w[i-2];w[i]=(w[i-16]+(rr(a,7)^rr(a,18)^(a>>>3))+w[i-7]+(rr(b,17)^rr(b,19)^(b>>>10)))|0}}
+  let[a,b,c,d,e,f,g,hh]=H;
+  for(let i=0;i<64;i++){const t1=(hh+(rr(e,6)^rr(e,11)^rr(e,25))+((e&f)^(~e&g))+K[i]+w[i])|0,t2=((rr(a,2)^rr(a,13)^rr(a,22))+((a&b)^(a&c)^(b&c)))|0;
+   hh=g;g=f;f=e;e=(d+t1)|0;d=c;c=b;b=a;a=(t1+t2)|0}
+  [a,b,c,d,e,f,g,hh].forEach((v,i)=>H[i]=(H[i]+v)|0)}
+ return H.map(x=>(x>>>0).toString(16).padStart(8,'0')).join('')}
+const sha=async s=>{
+ try{if(window.crypto&&crypto.subtle)return[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('')}catch(e){}
+ return sha256js(s)};
+/* <dialog> для старых телефонов */
+const openD=d=>{
+ if(!d){console.warn('openD: dialog not found');return}
+ // закрыть другие открытые dialog, чтобы showModal не блокировался
+ document.querySelectorAll('dialog[open]').forEach(x=>{if(x!==d){try{x.close()}catch(e){x.removeAttribute('open')}}});
+ try{
+  if(typeof d.showModal==='function')d.showModal();
+  else{d.classList.add('fb');d.setAttribute('open','')}
+ }catch(e){console.warn(e);d.setAttribute('open','');d.classList.add('fb')}
+};
+const closeD=d=>{if(!d)return;try{if(typeof d.close==='function')d.close();else d.removeAttribute('open')}catch(e){d.removeAttribute('open')}d.classList.remove('fb')};
+let fails=0,lockUntil=0;
+let MEM=null,DRAFT=null,USER=null; /* USER = {login, role, name} после входа через API */
+/* Переключатель видимости пароля — для всех password-полей, включая модальные окна. */
+function initPasswordToggles(root=document){
+ root.querySelectorAll('input[type="password"]').forEach(input=>{
+  if(input.dataset.eyeReady==='1')return;input.dataset.eyeReady='1';
+  const wrap=document.createElement('span');wrap.className='password-wrap';input.parentNode.insertBefore(wrap,input);wrap.appendChild(input);
+  const btn=document.createElement('button');btn.type='button';btn.className='password-toggle';btn.setAttribute('aria-label','Показать пароль');btn.setAttribute('aria-pressed','false');btn.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>';
+  btn.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const show=input.type==='password';input.type=show?'text':'password';btn.setAttribute('aria-label',show?'Скрыть пароль':'Показать пароль');btn.setAttribute('aria-pressed',show?'true':'false');btn.innerHTML=show?'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 10.6a2 2 0 0 0 2.8 2.8"/><path d="M9.9 5.2A10.8 10.8 0 0 1 12 5c6.4 0 10 7 10 7a15 15 0 0 1-3.1 3.8M6.2 6.2C3.5 8 2 12 2 12s3.6 7 10 7c1.3 0 2.5-.3 3.5-.8"/></svg>':'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>';});
+  wrap.appendChild(btn);
+ });
+}
+initPasswordToggles();
+new MutationObserver(records=>records.forEach(r=>r.addedNodes.forEach(n=>{if(n.nodeType===1){if(n.matches?.('input[type="password"]'))initPasswordToggles(n.parentNode||document);else initPasswordToggles(n)}}))).observe(document.documentElement,{childList:true,subtree:true});
+const safeGet=()=>{if(MEM)return MEM;try{return sessionStorage.getItem('admin')}catch(e){return null}};
+const safeSet=v=>{MEM=v||null;try{v?sessionStorage.setItem('admin',v):sessionStorage.removeItem('admin')}catch(e){}};
+function currentUser(){return USER || null;}
+const FULL_ROLES=['owner','deputy_owner','chief_admin','admin'];
+const JUDGE_ROLES=['senior_judge','judge',...FULL_ROLES];
+const REGS_ROLES=['senior_judge','chief_coordinator','coordinator','senior_manager','team_manager','chief_appeals','appeals',...FULL_ROLES];
+const MANAGE_ROLES=['senior_judge','chief_coordinator',...FULL_ROLES];
+const ROLE_LABEL_UI={owner:'Владелец MAJOR',deputy_owner:'Заместитель владельца',chief_admin:'Главный администратор',admin:'Администратор',senior_judge:'Старший судья',judge:'Судья матчей',chief_coordinator:'Главный координатор',coordinator:'Координатор',senior_manager:'Старший менеджер',team_manager:'Менеджер команд',chief_appeals:'Главный специалист (апелляции)',appeals:'Специалист по апелляции',media_head:'Руководитель медиа',stream_host:'Ведущий трансляции',commentator:'Комментатор',designer:'Дизайнер',video_editor:'Видеомонтажёр',pr_manager:'PR-менеджер',captain:'Капитан команды'};
+function isAdmin(){const u=currentUser(); return !!(u && FULL_ROLES.includes(u.role));}
+function canManage(){const u=currentUser(); return !!(u && MANAGE_ROLES.includes(u.role));}
+function canRegs(){const u=currentUser(); return !!(u && REGS_ROLES.includes(u.role));}
+function canJudge(){const u=currentUser(); return !!(u && JUDGE_ROLES.includes(u.role));}
+function isCaptain(){const u=currentUser(); return !!(u && (u.role==='captain'||FULL_ROLES.includes(u.role)));}
+function roleTitle(r){return ROLE_LABEL_UI[r]||r||'';}
+function getAdminUiMode(){try{return sessionStorage.getItem('adminUiMode')||'admin'}catch(e){return 'admin'}}
+function setAdminUiMode(m){try{sessionStorage.setItem('adminUiMode',m)}catch(e){} updateAdminButtons()}
+function getAbCollapsed(){try{return sessionStorage.getItem('adminBarCollapsed')!=='0'}catch(e){return true}}
+function setAbCollapsed(v){try{sessionStorage.setItem('adminBarCollapsed',v?'1':'0')}catch(e){} const bar=$('adminbar'); if(!bar)return;
+ bar.classList.toggle('collapsed',!!v); const t=$('abCollapse'); if(t){t.textContent=v?'▾':'▴';t.setAttribute('aria-expanded',v?'false':'true')}}
+function updateAdminButtons(){
+ const u=currentUser();
+ const adm=isAdmin();
+ const cap=isCaptain();
+ const jud=canJudge();
+ const mode=getAdminUiMode(); // admin | user
+ const adminTools=adm && mode==='admin';
+ const regTools=canRegs() && (adm?mode==='admin':true);
+ const manageTools=canManage() && (adm?mode==='admin':true);
+ const bar=$('adminbar');
+ if(bar){
+  bar.hidden=!u;
+  bar.classList.toggle('user-mode', adm && mode==='user');
+  setAbCollapsed(getAbCollapsed());
+ }
+ if($('who'))$('who').textContent=u ? ((u.name||u.login)+' · '+roleTitle(u.role)) : '';
+ if($('abNote'))$('abNote').textContent=adm?(mode==='admin'?'режим админа':'как посетитель'):roleTitle(u&&u.role);
+ if($('abMode')){
+  $('abMode').hidden=!adm;
+  $('abMode').classList.toggle('on', mode==='admin');
+  $('abMode').textContent=mode==='admin'?'Админ':'Просмотр';
+ }
+ if($('inbBtn'))$('inbBtn').hidden=!(API&&regTools);
+ if($('bkBtn'))$('bkBtn').hidden=!(API&&adminTools);
+ if($('regBtn')){
+  $('regBtn').hidden=!(API&&adminTools);
+  if(API&&adminTools)$('regBtn').textContent=(DATA&&DATA.regOpen!==false)?'Приём: вкл':'Приём: выкл';
+ }
+ if($('editBtn'))$('editBtn').hidden=!adminTools;
+ if($('tournamentBtn'))$('tournamentBtn').hidden=!adminTools;
+ if($('manageBtn'))$('manageBtn').hidden=!(API&&manageTools);
+ if($('capBtn'))$('capBtn').hidden=!cap;
+ if($('judgeBtn'))$('judgeBtn').hidden=!jud;
+ if($('notifBtn'))$('notifBtn').hidden=!u;
+ [$('loginBtn'),$('loginBtn3')].forEach(b=>{if(b)b.textContent=u?'Выйти':'Вход'});
+}
+// Свернуть / режим
+document.addEventListener('click',e=>{
+ if(e.target&&e.target.id==='abCollapse'){e.preventDefault();setAbCollapsed(!getAbCollapsed());return}
+ if(e.target&&e.target.id==='abMode'){e.preventDefault();setAdminUiMode(getAdminUiMode()==='admin'?'user':'admin');return}
+});
+function render(){const u=currentUser();updateAdminButtons();renderAll();if(API){loadPublicTeams();loadTournaments()}if(API&&canRegs())loadRegs();if(u&&API)loadNotifs()}
+let SELECTED_TOURNAMENT=null;
+async function loadTournaments(){
+ const box=$('tournamentList');if(!box||!API)return;
+ const sr=await api('/public/platform/stats');if(sr.ok&&$('platformStats')){const x=sr.stats;$('platformStats').innerHTML=`<div class="profile-stat"><b>${x.tournaments}</b><small>Турниры</small></div><div class="profile-stat"><b>${x.teams}</b><small>Команды</small></div><div class="profile-stat"><b>${x.completed_matches}/${x.matches}</b><small>Завершённые матчи</small></div><div class="profile-stat"><b>${x.players}</b><small>Игроки</small></div>`}
+ const r=await api('/tournaments');if(!r.ok){box.innerHTML='<p class="empty">Не удалось загрузить турниры.</p>';return}
+ if(!r.items.length){box.innerHTML='<p class="empty">Пока нет дополнительных турниров. Администратор может создать первый в панели «Турниры v5.0».</p>';return}
+ box.innerHTML=r.items.map(t=>`<article class="format-card"><div class="num">${t.status==='active'?'АКТИВЕН':t.status==='completed'?'ЗАВЕРШЁН':t.status==='registration'?'РЕГИСТРАЦИЯ':'ЧЕРНОВИК'}</div><h3>${h(t.name)}</h3><p>${t.format==='single'?'Single Elimination':'Round Robin'} · до ${t.size} команд · ${t.team_count} участников · ${t.match_count} матчей</p><button class="btn secondary tn-view" type="button" data-tid="${t.id}" style="margin-top:16px">Открыть турнир</button></article>`).join('');
+ box.querySelectorAll('.tn-view').forEach(b=>b.onclick=()=>viewTournament(+b.dataset.tid));
+}
+async function viewTournament(id){const r=await api('/tournaments/'+id);if(!r.ok){alert(r.error||'Ошибка');return}const t=r.tournament;$('tvTitle').textContent=t.name;
+ const standings=r.standings.length?`<h3>Таблица</h3><div class="judge-match">${r.standings.map((x,i)=>`<div>${i+1}. <b>${h(x.name)}</b> — ${x.points} очк. · ${x.wins} побед · ${x.losses} поражений</div>`).join('')}</div>`:'';
+ const matches=r.matches.length?r.matches.map(m=>`<div class="judge-match"><b>Раунд ${m.round} · Матч ${m.pos}</b><div>${h(m.team1_name||'Ожидает команду')} — ${h(m.team2_name||'Ожидает команду')}</div><small>${h(m.score||m.status)}${m.scheduled_at?' · Запланирован: '+fmtRuDate(m.scheduled_at):''}${m.judge_name?' · Судья: '+h(m.judge_name):''}</small>${currentUser()&&currentUser().role==='captain'&&m.team1_id&&m.team2_id?`<details style="margin-top:8px"><summary>Подать апелляцию</summary><textarea data-appeal-reason="${m.id}" rows="2" placeholder="Опишите причину (от 10 символов)"></textarea><button class="btn secondary appeal-send" data-mid="${m.id}" type="button">Отправить апелляцию</button></details>`:''}${canJudge()&&m.team1_id&&m.team2_id?`<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><select data-tmatch-winner="${m.id}"><option value="${m.team1_id}">Победитель: ${h(m.team1_name)}</option><option value="${m.team2_id}">Победитель: ${h(m.team2_name)}</option></select><input data-tmatch-score="${m.id}" placeholder="Счёт 2:0" maxlength="30" style="max-width:110px"><button type="button" class="btn secondary tv-save" data-mid="${m.id}">Сохранить</button></div>`:''}${canJudge()&&['done','walkover'].includes(m.status)?`<details class="stats-entry" style="margin-top:10px"><summary>Внести статистику игроков</summary><small>Формат: ID_команды,ник,убийства,смерти,ассисты,MVP(0/1). ID команд: ${m.team1_id} — ${h(m.team1_name)}; ${m.team2_id} — ${h(m.team2_name)}. Одна строка на игрока.</small><textarea data-player-stats="${m.id}" rows="5" placeholder="${m.team1_id},PlayerOne,18,10,4,1
+${m.team2_id},PlayerTwo,12,14,6,0"></textarea><button class="btn secondary tv-stats-save" data-mid="${m.id}" type="button">Сохранить статистику</button></details>`:''}</div>`).join(''):'<p class="empty">Матчи ещё не сформированы.</p>';
+ const playerStats=(r.playerStats||[]).length?`<h3>Статистика игроков</h3>${r.tournamentMvp?`<div class="judge-match" style="border-color:var(--red2)"><b>🏆 MVP турнира: ${h(r.tournamentMvp.player_name)}</b><div>${h(r.tournamentMvp.team_name)} · ${r.tournamentMvp.mvp} MVP · рейтинг ${r.tournamentMvp.rating}</div><button class="btn secondary player-profile-open" type="button" data-player="${h(r.tournamentMvp.player_name)}">Открыть профиль</button></div>`:''}<div class="judge-match"><div class="table-wrap"><table><thead><tr><th>Игрок</th><th>Команда</th><th>K</th><th>D</th><th>A</th><th>MVP</th><th>Рейтинг</th></tr></thead><tbody>${r.playerStats.map(x=>`<tr><td><button class="link-btn player-profile-open" type="button" data-player="${h(x.player_name)}">${h(x.player_name)}</button></td><td>${h(x.team_name)}</td><td>${x.kills}</td><td>${x.deaths}</td><td>${x.assists}</td><td>${x.mvp}</td><td><b>${x.rating}</b></td></tr>`).join('')}</tbody></table></div></div><p class="hint">Рейтинг: ${h(r.playerRatingFormula||'K + 0.5×A + 5×MVP − 0.25×D')}. Это внутренняя оценка MAJOR CSS.</p><button class="btn secondary player-leaderboard-open" type="button">Общий рейтинг игроков</button>`:'<h3>Статистика игроков</h3><p class="empty">Индивидуальная статистика пока не опубликована.</p><button class="btn secondary player-leaderboard-open" type="button">Общий рейтинг игроков</button>';
+ $('tvBody').innerHTML=`<p class="profile-muted">${t.format==='single'?'Single Elimination':'Round Robin'} · ${t.status} · ${r.teams.length}/${t.size} команд · BO${t.bo}</p>${t.status==='registration'&&currentUser()&&currentUser().role==='captain'?'<button class="btn tn-apply" type="button">Подать заявку своей команды</button>':''}<h3>Участники</h3><p>${r.teams.map(x=>h(x.name)).join(' · ')||'Пока нет команд'}</p>${standings}${playerStats}<h3>Матчи</h3>${matches}`;
+ $('tvBody').querySelector('.tn-apply')?.addEventListener('click',async()=>{const x=await api('/tournaments/'+id+'/applications',{method:'POST',body:{}});alert(x.ok?'Заявка отправлена организаторам.':(x.error||'Ошибка'));await viewTournament(id)});$('tvBody').querySelectorAll('.appeal-send').forEach(b=>b.onclick=async()=>{const mid=b.dataset.mid,reason=$('tvBody').querySelector('[data-appeal-reason="'+mid+'"]').value.trim();const x=await api('/tournaments/'+id+'/appeals',{method:'POST',body:{match_id:+mid,reason}});alert(x.ok?'Апелляция отправлена.':(x.error||'Ошибка'))});$('tvBody').querySelectorAll('.tv-save').forEach(b=>b.onclick=async()=>{const mid=b.dataset.mid,win=+$('tvBody').querySelector('[data-tmatch-winner="'+mid+'"]').value,score=$('tvBody').querySelector('[data-tmatch-score="'+mid+'"]').value.trim();if(!score){alert('Укажите счёт матча.');return}const x=await api('/tournaments/'+id+'/matches/'+mid+'/result',{method:'POST',body:{winner_team_id:win,score}});if(!x.ok){alert(x.error||'Не удалось сохранить');return}await viewTournament(id);loadTournaments()});$('tvBody').querySelectorAll('.tv-stats-save').forEach(b=>b.onclick=async()=>{const mid=b.dataset.mid,raw=$('tvBody').querySelector('[data-player-stats="'+mid+'"]').value.trim();const players=[];for(const line of raw.split(/\r?\n/).filter(Boolean)){const parts=line.split(',').map(x=>x.trim());if(parts.length!==6){alert('Каждая строка должна содержать 6 значений через запятую.');return}const [team_id,player_name,kills,deaths,assists,mvp]=parts;players.push({team_id:+team_id,player_name,kills:+kills,deaths:+deaths,assists:+assists,mvp:mvp==='1'||mvp.toLowerCase()==='да'})}const x=await api('/tournaments/'+id+'/matches/'+mid+'/stats',{method:'PUT',body:{players}});if(!x.ok){alert(x.error||'Не удалось сохранить статистику');return}alert('Сохранено записей: '+x.saved);await viewTournament(id)});
+ $('tvBody').querySelectorAll('.player-profile-open').forEach(b=>b.onclick=()=>openPlayerProfile(b.dataset.player));$('tvBody').querySelector('.player-leaderboard-open')?.addEventListener('click',openPlayerLeaderboard);
+ if($('tournamentViewDlg').open)$('tournamentViewDlg').close();$('tournamentViewDlg').showModal()}
+async function openPlayerProfile(name){const r=await api('/public/players/'+encodeURIComponent(name));if(!r.ok){alert(r.error||'Профиль не найден');return}const p=r.profile;$('playerProfileTitle').textContent='Игрок: '+p.player_name;$('playerProfileBody').innerHTML=`<div class="judge-match"><b>Рейтинг MAJOR CSS: ${p.rating}</b><div>Матчей: ${p.matches_played} · Турниров: ${p.tournaments_played}</div><div>K: ${p.kills} · D: ${p.deaths} · A: ${p.assists} · MVP: ${p.mvp}</div><small>Формула: K + 0.5×A + 5×MVP − 0.25×D</small></div><h3>История выступлений</h3>${r.history.map(x=>`<div class="judge-match"><b>${h(x.tournament_name)}</b><div>${h(x.team_name)} · Раунд ${x.round}, матч ${x.pos}</div><small>${h(x.score||x.match_status)} · K ${x.kills} / D ${x.deaths} / A ${x.assists}${x.mvp?' · MVP':''}</small></div>`).join('')}`;$('playerStatsDlg').showModal()}
+async function openPlayerLeaderboard(){const r=await api('/public/players?limit=50');if(!r.ok){alert(r.error||'Не удалось загрузить рейтинг');return}const items=r.items||[];$('playerLeaderboardBody').innerHTML=items.length?`<p class="hint">Формула рейтинга: ${h(r.formula)}. Рейтинг рассчитывается по опубликованной статистике всех доступных турниров.</p><div class="table-wrap"><table><thead><tr><th>#</th><th>Игрок</th><th>Рейтинг</th><th>Матчи</th><th>MVP</th><th>K/D/A</th></tr></thead><tbody>${items.map((x,i)=>`<tr><td>${i+1}</td><td><button class="link-btn player-profile-open" type="button" data-player="${h(x.player_name)}">${h(x.player_name)}</button></td><td><b>${x.rating}</b></td><td>${x.matches_played}</td><td>${x.mvp}</td><td>${x.kills}/${x.deaths}/${x.assists}</td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">Пока нет опубликованной статистики игроков.</p>';$('playerLeaderboardBody').querySelectorAll('.player-profile-open').forEach(b=>b.onclick=()=>openPlayerProfile(b.dataset.player));$('playerLeaderboardDlg').showModal()}
+$('tvClose').onclick=()=>$('tournamentViewDlg').close();
+let PUBLIC_TEAMS=[];
+let COMPARE_TEAM_IDS=new Set();
+function updateTeamCompareToolbar(){
+ const bar=$('teamCompareToolbar'),btn=$('teamCompareOpen'); if(!bar||!btn)return;
+ const n=COMPARE_TEAM_IDS.size;bar.hidden=!PUBLIC_TEAMS.length;btn.disabled=n!==2;btn.textContent='Сравнить команды ('+n+'/2)';
+ $('teamCompareHint').textContent=n===0?'Отметьте две команды для сравнения.':n===1?'Выбрана одна команда. Выберите ещё одну.':'Две команды выбраны — можно сравнивать.';
+}
+async function loadPublicTeams(){
+ const box=$('teamList'); if(!box)return;
+ const r=await api('/public/teams');
+ if(!r.ok||!Array.isArray(r.items))return;
+ PUBLIC_TEAMS=r.items;COMPARE_TEAM_IDS=new Set();
+ if(!PUBLIC_TEAMS.length){box.innerHTML='<p class="empty">Публичные команды пока не добавлены.</p>';updateTeamCompareToolbar();return;}
+ box.classList.add('team-profile-grid');
+ box.innerHTML=PUBLIC_TEAMS.map(t=>{
+  const logo=t.logo&&(/^(data:image\/|https:\/\/)/i.test(t.logo))?`<img class="team-profile-logo" src="${h(t.logo)}" alt="">`:'<div class="team-profile-logo"></div>';
+  return `<div class="team-profile-card-wrap"><button type="button" class="team-profile-card" data-team-profile="${t.id}">${logo}<span class="team-profile-meta"><b>${h(t.name)}</b><small>${t.roster.length} игроков · ${t.wins} побед / ${t.losses} поражений</small><small>Рейтинг ${t.rating} · ${t.matchCount} матчей</small></span></button><button type="button" class="team-compare-pick" data-team-compare="${t.id}">＋ Добавить к сравнению</button></div>`;
+ }).join('');
+ box.querySelectorAll('[data-team-profile]').forEach(b=>b.onclick=()=>openTeamProfile(+b.dataset.teamProfile));
+ box.querySelectorAll('[data-team-compare]').forEach(b=>b.onclick=()=>{
+  const id=+b.dataset.teamCompare;
+  if(COMPARE_TEAM_IDS.has(id))COMPARE_TEAM_IDS.delete(id);
+  else if(COMPARE_TEAM_IDS.size<2)COMPARE_TEAM_IDS.add(id);
+  else {alert('Для сравнения можно выбрать только две команды. Сначала снимите один выбор.');return;}
+  b.classList.toggle('selected',COMPARE_TEAM_IDS.has(id));b.textContent=COMPARE_TEAM_IDS.has(id)?'✓ Выбрана для сравнения':'＋ Добавить к сравнению';updateTeamCompareToolbar();
+ });
+ updateTeamCompareToolbar();
+}
+$('teamCompareOpen')?.addEventListener('click',openTeamCompare);
+async function openTeamCompare(){
+ if(COMPARE_TEAM_IDS.size!==2)return;
+ const ids=[...COMPARE_TEAM_IDS];
+ const r=await api('/public/teams/compare?ids='+ids.join(','));
+ if(!r.ok){alert(r.error||'Не удалось сравнить команды');return;}
+ const [a,b]=r.items;
+ const rows=[['Рейтинг',x=>x.rating],['Победы',x=>x.wins],['Поражения',x=>x.losses],['Матчи',x=>x.matches_played],['Процент побед',x=>x.win_rate+'%'],['Турниры',x=>x.tournaments],['Титулы чемпиона',x=>x.tournament_titles],['Игроки в составе',x=>x.roster_count],['Убийства',x=>x.kills],['Смерти',x=>x.deaths],['Ассисты',x=>x.assists],['MVP',x=>x.mvp],['Капитан',x=>x.captain||'Не указан']];
+ $('teamCompareBody').innerHTML=`<div class="compare-grid">${[a,b].map((t,i)=>`<div class="compare-card"><h3>${h(t.name)}</h3>${rows.map(([label,get])=>`<div class="compare-stat"><span>${label}</span><b>${h(String(get(t)))}</b></div>`).join('')}</div>`).join('')}</div><p class="hint">Показатели собраны из опубликованных результатов старой сетки и турниров платформы. Если в системе нет данных, значение будет нулевым.</p>`;
+ $('teamCompareDlg').showModal();
+}
+async function openTeamProfile(id){
+ const r=await api('/public/teams/'+id); if(!r.ok||!r.team){alert(r.error||'Не удалось открыть профиль');return}
+ const t=r.team;
+ $('tpName').textContent=t.name;
+ const logo=t.logo&&(/^(data:image\/|https:\/\/)/i.test(t.logo))?`<img src="${h(t.logo)}" alt="" style="width:76px;height:76px;object-fit:cover;border-radius:14px">`:'';
+ const roster=(t.roster||[]).length?(t.roster||[]).map(p=>`<button class="player-profile-card" type="button" data-player-profile="${h(p.id)}"><b>${h(p.nick||p.name||'Игрок')}</b><small>${h(p.name||'')}${p.role?' · '+h(p.role):''}</small><small>Открыть профиль игрока →</small></button>`).join(''):'<p class="profile-muted">Состав пока не заполнен.</p>';
+ const matches=(t.matches||[]).length?(t.matches||[]).map(m=>`<div class="profile-match"><span>${h(m.team1_name||'—')} — ${h(m.team2_name||'—')}</span><b>${h(m.score||m.status||'—')}</b></div>`).join(''):'<p class="profile-muted">Завершённых матчей пока нет.</p>';
+ const achievements=(t.achievements||[]).length?`<div class="achievement-list">${t.achievements.map(a=>`<span class="achievement-chip">🏅 ${h(a.label)}${a.count>1?' ×'+a.count:''}</span>`).join('')}</div>`:'<p class="profile-muted">Достижения появятся после завершённых турниров и матчей.</p>';
+ const tournamentHistory=(t.tournamentHistory||[]).length?t.tournamentHistory.map(x=>`<div class="profile-match"><span>${h(x.tournament_name)}${x.champion?' · 🏆 чемпион':''}</span><b>${x.wins||0}W / ${x.losses||0}L</b></div>`).join(''):'<p class="profile-muted">Команда ещё не участвовала в турнирах платформы.</p>';
+ const playerStats=(t.playerStats||[]).length?`<div class="table-wrap"><table><thead><tr><th>Игрок</th><th>K</th><th>D</th><th>A</th><th>MVP</th></tr></thead><tbody>${t.playerStats.map(x=>`<tr><td>${h(x.player_name)}</td><td>${x.kills}</td><td>${x.deaths}</td><td>${x.assists}</td><td>${x.mvp}</td></tr>`).join('')}</tbody></table></div>`:'<p class="profile-muted">Статистика игроков пока не опубликована.</p>';
+ $('tpBody').innerHTML=`<div class="row" style="align-items:center;gap:14px">${logo}<div><b>Капитан:</b> ${h(t.captain||'Не указан')}<div class="profile-muted">Рейтинг команды: ${t.rating}</div>${t.captain_user_id?'<button class="btn secondary" id="openCaptainProfile" type="button" style="margin-top:8px">Профиль капитана</button>':''}</div></div>
+ <div class="profile-stats"><div class="profile-stat"><b>${t.wins}</b><small>Победы</small></div><div class="profile-stat"><b>${t.losses}</b><small>Поражения</small></div><div class="profile-stat"><b>${t.matchesPlayed||t.matches.length}</b><small>Матчи</small></div></div>
+ <h3>Достижения</h3>${achievements}<h3 style="margin-top:18px">Состав команды</h3><div class="profile-roster">${roster}</div><h3 style="margin-top:18px">Статистика состава</h3>${playerStats}<h3 style="margin-top:18px">История турниров</h3>${tournamentHistory}<h3 style="margin-top:18px">Последние матчи</h3>${matches}`;
+ $('tpBody').querySelector('#openCaptainProfile')?.addEventListener('click',()=>openCaptainProfile(t.id));
+ $('tpBody').querySelectorAll('[data-player-profile]').forEach(b=>b.onclick=()=>{
+  const p=(t.roster||[]).find(x=>x.id===b.dataset.playerProfile); if(!p)return;
+  if(p.nick){openPlayerProfile(p.nick);return;}
+  $('ppName').textContent=p.nick||p.name||'Игрок';
+  $('ppBody').innerHTML=`<p><b>Команда:</b> ${h(t.name)}</p><p><b>Имя:</b> ${h(p.name||'Не указано')}</p><p><b>Игровой ник:</b> ${h(p.nick||'Не указан')}</p><p><b>Роль / позиция:</b> ${h(p.role||'Не указана')}</p><p>${h(p.bio||'Игрок пока не добавил информацию о себе.')}</p><p class="profile-muted">Индивидуальная игровая статистика будет добавляться по мере развития платформы.</p>`;
+  openD($('playerProfileDlg'));
+ });
+ openD($('teamProfileDlg'));
+}
+async function openCaptainProfile(teamId){
+ const r=await api('/public/captains/'+teamId);if(!r.ok){alert(r.error||'Профиль капитана недоступен');return;}
+ const c=r.captain;$('captainProfileTitle').textContent='Капитан: '+c.name;
+ $('captainProfileBody').innerHTML=`<div class="judge-match"><b>${h(c.name)}</b><div>Команда: ${h(c.team_name)}</div><div>Турниров под руководством: ${c.tournaments_led}</div></div><h3>История турниров</h3>${(r.tournaments||[]).length?r.tournaments.map(t=>`<div class="profile-match"><span>${h(t.name)}</span><b>${h(t.status)}</b></div>`).join(''):'<p class="profile-muted">История турниров пока отсутствует.</p>'}`;
+ $('captainProfileDlg').showModal();
+}
+$('tpClose').onclick=()=>closeD($('teamProfileDlg'));
+$('ppClose').onclick=()=>closeD($('playerProfileDlg'));
+
+function toggle(){if(currentUser()){logout()}else{$('err').textContent='';openD(dlg);$('u').focus()}}
+$('loginBtn').onclick=$('loginBtn3').onclick=()=>{setMenu(false);toggle()};$('logout').onclick=()=>logout();
+$('cancel').onclick=()=>{resetLoginForm();closeD(dlg)};
+function resetLoginForm(){$('resendWrap').style.display='none';$('pw').value='';if($('lcode'))$('lcode').value='';if($('lcodeWrap'))$('lcodeWrap').style.display='none';$('err').textContent=''}
+async function doLogin(){
+ if(Date.now()<lockUntil){$('err').textContent='Слишком много попыток. Подождите '+Math.ceil((lockUntil-Date.now())/1000)+' с.';return}
+ if(API){const uu=$('u').value.trim().toLowerCase(),body={user:uu,pass:$('pw').value};const code=$('lcode')?$('lcode').value.trim():'';if(code&&$('lcodeWrap').style.display!=='none')body.code=code;
+  const r=await api('/login',{method:'POST',body});
+  if(r.need_2fa){$('lcodeWrap').style.display='';$('lcode').value='';$('lcode').focus();$('err').textContent=r.error||'Введите код из приложения-аутентификатора (или резервный код).';return}
+  if(r.need_email_verify){$('pw').value='';$('resendWrap').style.display='';$('err').textContent=r.error;return}
+  $('pw').value='';$('lcode').value='';$('lcodeWrap').style.display='none';
+  if(r.ok){const role=ROLE_LABEL_UI[r.role]?r.role:'captain';USER={login:uu, role, name: r.name||uu, must_set_password:!!r.must_set_password, totp:!!r.totp, must_2fa:!!r.must_2fa};safeSet(uu);closeD(dlg);render();if(role==='captain')loadMyTeam();if(r.must_set_password)openSetPassword(true);else if(r.must_2fa)openTwofa();
+   if(typeof r.recovery_left==='number')setTimeout(()=>alert('Вы вошли по резервному коду. Осталось резервных кодов: '+r.recovery_left+'. Если телефон потерян — настройте приложение заново (Двухфакторная защита → отключить и включить).'),300)}
+  else $('err').textContent=r.error||'Неверный логин или пароль.';return}
+ let u,hx;try{u=$('u').value.trim().toLowerCase();hx=await sha(SALT+':'+u+':'+$('pw').value)}catch(err){$('err').textContent='Ошибка проверки. Обновите страницу.';return}
+ if(ADMINS[u]&&ADMINS[u]===hx){fails=0;USER={login:u,role:'admin',name:u};safeSet(u);$('pw').value='';closeD(dlg);render()}
+ else{fails++;$('pw').value='';$('err').textContent='Неверный логин или пароль.';if(fails>=5){lockUntil=Date.now()+30000;fails=0}}
+}
+$('loginForm').addEventListener('submit',e=>e.preventDefault());$('edForm').addEventListener('submit',e=>e.preventDefault());
+$('teamCompareClose')?.addEventListener('click',()=>closeD($('teamCompareDlg')));$('captainProfileClose')?.addEventListener('click',()=>closeD($('captainProfileDlg')));$('playerProfileClose')?.addEventListener('click',()=>closeD($('playerStatsDlg')));$('playerLeaderboardClose')?.addEventListener('click',()=>closeD($('playerLeaderboardDlg')));
+$('loginGo').onclick=doLogin;
+let RESET_TOKEN='';
+$('forgotOpen').onclick=()=>{ $('forgotMsg').textContent='';$('forgotEmail').value='';closeD(dlg);openD($('forgotDlg'));$('forgotEmail').focus(); };
+$('forgotCancel').onclick=()=>{closeD($('forgotDlg'));openD(dlg)};
+$('forgotSend').onclick=async()=>{const email=$('forgotEmail').value.trim();if(!email){$('forgotMsg').textContent='Введите email.';return}const b=$('forgotSend');b.disabled=true;const r=await api('/password/forgot',{method:'POST',body:{email}});b.disabled=false;$('forgotMsg').textContent=r.message||r.error||'Если адрес подходит, письмо будет отправлено.';};
+$('resetSave').onclick=async()=>{const a=$('resetPass').value,b=$('resetPass2').value;if(a.length<12||a.length>80){$('resetMsg').textContent='Пароль должен содержать от 12 до 80 символов.';return}if(a!==b){$('resetMsg').textContent='Пароли не совпадают.';return}const r=await api('/password/reset',{method:'POST',body:{token:RESET_TOKEN,pass:a}});$('resetMsg').textContent=r.message||r.error||'Ошибка';if(r.ok){RESET_TOKEN='';$('resetPass').value='';$('resetPass2').value='';history.replaceState({},'',location.pathname);setTimeout(()=>{closeD($('resetDlg'));openD(dlg)},900)}};
+const resetParam=new URLSearchParams(location.search).get('reset');if(resetParam){RESET_TOKEN=resetParam;openD($('resetDlg'));}
+
+[$('u'),$('pw'),$('lcode')].forEach(i=>i.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();doLogin()}}));
+/* ===== Данные сайта ===== */
+let BASE=JSON.parse($('siteData').textContent),API=false,REGS=[],REGST=null;const PKG0=BASE.packages;
+const h=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let DATA=BASE;
+function loadData(){let d=null;if(isAdmin()&&!API){try{d=JSON.parse(DRAFT||localStorage.getItem('draft'))}catch(e){}}DATA=Object.assign({news:[],prizes:[],schedule:[],teams:[],streams:[],partners:[],results:{}},d||BASE);if(!Array.isArray(DATA.packages))DATA.packages=PKG0;DATA.donateUrl=DATA.donateUrl||'';DATA.regOpen=DATA.regOpen!==false;DATA.regAuto=true;DATA.checkinUntil='';DATA.maps=Array.isArray(DATA.maps)?DATA.maps:[];DATA.mapsNote=DATA.mapsNote||'';DATA.privOrg=DATA.privOrg||'';DATA.privContact=DATA.privContact||'';DATA.privRetention=DATA.privRetention||'';DATA.regMax=+DATA.regMax||0;DATA.regUntil=DATA.regUntil||'';DATA.cfg=Object.assign({size:64,format:'single',bo:1,boSemi:1,boFinal:1},DATA.cfg||{})}
+function saveDraft(){if(API){BASE=DATA;api('/data',{method:'PUT',body:DATA}).then(r=>{if(!r.ok)alert('Не удалось сохранить: '+(r.error||r.status));else refreshReg()});return}DRAFT=JSON.stringify(DATA);try{localStorage.setItem('draft',JSON.stringify(DATA))}catch(e){}}
+
+
+/* ===== Связь с сервером (если сайт запущен через server.js) ===== */
+const api=(pth,o={})=>fetch('/api'+pth,{method:o.method||'GET',headers:{'Content-Type':'application/json'},credentials:'same-origin',body:o.body?JSON.stringify(o.body):undefined}).then(async r=>({ok:r.ok,status:r.status,...(await r.json().catch(()=>({})))})).catch(()=>({ok:false,error:'Нет связи с сервером'}));
+$('resendVerify').onclick=async()=>{const uu=$('u').value.trim().toLowerCase();if(!uu){$('err').textContent='Введите логин.';return}const b=$('resendVerify');b.disabled=true;const r=await api('/email/resend',{method:'POST',body:{login:uu}});b.disabled=false;$('err').textContent=r.message||r.error||'Готово.'};
+$('verifyOk').onclick=()=>{closeD($('verifyDlg'));openD(dlg)};
+(async()=>{const t=new URLSearchParams(location.search).get('verify');if(!t)return;history.replaceState({},'',location.pathname);openD($('verifyDlg'));const r=await api('/email/verify',{method:'POST',body:{token:t}});$('verifyMsg').textContent=r.message||r.error||'Не удалось подтвердить email.';$('verifyOk').textContent=r.ok?'Войти':'Закрыть';if(!r.ok)$('verifyOk').onclick=()=>closeD($('verifyDlg'))})();
+async function logout(){if(API)await api('/logout',{method:'POST'});USER=null;safeSet(null);render()}
+async function loadMyTeam(){if(!API||!isCaptain())return;const r=await api('/my-team');if(r.ok&&r.team){console.log('Моя команда:',r.team)}}
+async function checkMe(){if(!API)return;const r=await api('/me');if(r.ok&&r.user){USER={login:r.user.login,role:r.user.role,name:r.user.name||r.user.login,team_id:r.user.team_id,must_set_password:!!r.user.must_set_password,totp:!!r.user.totp,must_2fa:!!r.user.must_2fa};safeSet(r.user.login);render();if(r.user.must_set_password)openSetPassword(true);else if(r.user.must_2fa)openTwofa()}}
+
+/* ===== Подписи ===== */
+const FMT={single:'Single Elimination',roundrobin:'Round Robin (круговой)'};
+const f1=n=>n%10===1&&n%100!==11,f2=n=>n%10>=2&&n%10<=4&&(n%100<10||n%100>=20);
+const teamsWord=n=>n+' '+(f1(n)?'команда':f2(n)?'команды':'команд');
+const matchWord=n=>n+' '+(f1(n)?'матч':f2(n)?'матча':'матчей');
+const stageName=n=>n==2?'Финал':n==4?'Полуфинал':n==8?'Четвертьфинал':'1/'+n/2+' финала';
+const boFor=(n,c)=>n==2?c.boFinal:n==4?c.boSemi:c.bo;
+const boText=c=>c.format==='single'?`Система турнира — Single Elimination. Матчи играются до ${c.bo==1?'одной карты (BO1)':'победы в серии BO'+c.bo}`+(c.boSemi!=c.bo?`, полуфиналы — BO${c.boSemi}`:'')+(c.boFinal!=c.bo?`, финал — BO${c.boFinal}`:'')+'. Карты и детали — в регламенте.':`Система турнира — Round Robin, матчи в формате BO${c.bo}. Карты и детали — в регламенте.`;
+const safeUrl=u=>/^https?:\/\/[^\s]+$/i.test(String(u||''))?u:'';
+const resW=rv=>rv==null?null:(typeof rv==='object'?rv.w:rv);
+
+/* ===== Сетки ===== */
+function buildBracket(){
+ const c=DATA.cfg;let cur=DATA.teams.slice(0,c.size);while(cur.length<c.size)cur.push(null);
+ const rounds=[];let r=0;
+ while(cur.length>1){const ms=[],next=[];
+  for(let i=0;i<cur.length;i+=2){const a=cur[i],b=cur[i+1],rv=DATA.results[r+'-'+(i/2)];
+   // Результат только из сохранённых данных. Авто-бай (один соперник пуст) — только в 1-м раунде,
+   // иначе победитель «пролетал» до финала, пока второй матч ещё не сыгран.
+   let wi=resW(rv);
+   if(wi===null&&r===0){if(a&&!b)wi=0;else if(!a&&b)wi=1}
+   if(wi!==null&&!(wi?b:a))wi=null;
+   next.push(wi===null?null:(wi?b:a));
+   ms.push({a,b,wi,sc:(a&&b&&rv&&typeof rv==='object'&&rv.sc)||''})}
+  rounds.push({n:cur.length,ms});cur=next;r++}
+ return{rounds,champ:cur[0]}}
+
+function renderRR(T,adm){
+ const w=T.map(()=>0),pl=T.map(()=>0),ms=[];
+ for(let i=0;i<T.length;i++)for(let j=i+1;j<T.length;j++){const rv=DATA.results['rr:'+i+'-'+j],wi=resW(rv);if(wi!==null){pl[i]++;pl[j]++;w[wi?j:i]++}ms.push({i,j,wi,sc:(rv&&rv.sc)||''})}
+ const order=T.map((t,i)=>i).sort((a,b)=>w[b]-w[a]||pl[b]-pl[a]||String(T[a]).localeCompare(T[b]));
+ const tbl='<div class="bwrap"><table class="rrt"><thead><tr><th>#</th><th>Команда</th><th>И</th><th>В</th><th>П</th></tr></thead><tbody>'+order.map((i,k)=>`<tr><td>${k+1}</td><td>${h(T[i])}</td><td>${pl[i]}</td><td>${w[i]}</td><td>${pl[i]-w[i]}</td></tr>`).join('')+'</tbody></table></div>';
+ const bt=(m,s)=>`<button class="bt${m.wi===s?' win':''}" data-rr="${m.i}-${m.j}" data-s="${s}"${adm?'':' disabled'} title="${h(T[s?m.j:m.i])}">${h(T[s?m.j:m.i])}</button>`;
+ const scCell=sc=>{if(!sc)return'';const tp=/^т\.?\s*п\.?$|^tp$|тех/i.test(String(sc));return`<div class="sc${tp?' tp':''}">${h(tp?'ТП':sc)}</div>`};
+ return (adm?'<p class="note" style="margin:0 0 12px">Нажмите на победителя. Можно указать счёт или поставить техническое поражение сопернику.</p>':'')+tbl+`<details class="rrm"${adm?' open':''}><summary>Матчи (${ms.length}) · BO${DATA.cfg.bo}</summary><div class="rrgrid">`+ms.map(m=>`<div class="bm">${bt(m,0)}${bt(m,1)}${scCell(m.sc)}</div>`).join('')+'</div></details>'}
+
+function renderAll(){
+ loadData();const adm=isAdmin(),c=DATA.cfg,T=DATA.teams.slice(0,c.size);
+ document.querySelectorAll('[data-t]').forEach(el=>{const k=el.dataset.t;
+  el.textContent=k==='teams'?teamsWord(c.size):k==='size'?c.size:k==='fmt'?FMT[c.format]:
+  k==='fmtDesc'?(c.format==='single'?'Матчи на выбывание: победитель проходит в следующий раунд.':'Каждая команда играет со всеми остальными. Выше в таблице тот, у кого больше побед.'):
+  k==='fmtFaq'?(c.format==='single'?'Система на выбывание: проигравшая команда покидает турнир, победившая играет дальше, пока не определится чемпион.':'Круговая система: каждая команда играет с каждой, чемпионом становится лидер таблицы.'):boText(c)});
+ const lad=$('ladder');lad.hidden=c.format!=='single';let L='';
+ for(let n=c.size,i=0;n>=2;n/=2,i++)L+=`<li class="rung${n==2?' final':''}" style="--w:${Math.max(n/c.size*100,3.2)};--i:${i}"><span class="rung-name">${stageName(n)}</span><span class="rung-bar"><i></i><b>${n}</b></span><span class="rung-count">${matchWord(n/2)} · BO${boFor(n,c)}</span></li>`;
+ lad.innerHTML=L;
+ $('ladderNote').textContent=c.format==='single'?`Всего в сетке ${matchWord(c.size-1)}.`:`Всего ${matchWord(c.size*(c.size-1)/2)}: каждая команда играет со всеми.`;
+ $('newsList').innerHTML=DATA.news.length?DATA.news.map(n=>`<article><h3>${h(n.title)}</h3><p>${h(n.text)}</p></article>`).join(''):'<p class="note">Пока нет объявлений.</p>';
+ const rulesEl=$('rulesList');
+ if(rulesEl){const rules=DATA.rules||[];
+ rulesEl.innerHTML=rules.length?rules.map(r=>`<article class="rule-card"><h3>${h(r.title)}</h3><p>${h(r.text)}</p></article>`).join(''):'<p class="note" style="margin:0;grid-column:1/-1">Регламент пока не опубликован.</p>';}
+ $('streamList').innerHTML=DATA.streams.length?DATA.streams.map(s=>{const u=safeUrl(s.url);return `<article><h3>${h(s.title)}</h3><p>${h(s.when||'')}</p>${u?`<a class="btn" href="${h(u)}" target="_blank" rel="noopener noreferrer">Смотреть ↗</a>`:'<p class="note">Ссылка появится позже.</p>'}</article>`}).join(''):'<p class="note">Ссылки на трансляции появятся здесь перед стартом турнира.</p>';
+ const pl=$('partnerList');pl.hidden=!DATA.partners.length;pl.innerHTML=DATA.partners.map(x=>{const u=safeUrl(x.url);return u?`<a class="partner" href="${h(u)}" target="_blank" rel="noopener noreferrer sponsored">${h(x.name)}</a>`:`<span class="partner">${h(x.name)}</span>`}).join('');
+ if($('regBtn')&&!$('regBtn').hidden)$('regBtn').textContent=(DATA.regOpen!==false)?'Приём: вкл':'Приём: выкл';
+ $('donateBtn').href=safeUrl(DATA.donateUrl)||'https://t.me/Aleksus_06';
+ const pk=DATA.packages;$('pkgWrap').hidden=!pk.length;
+ $('pkgList').innerHTML=pk.map((x,i)=>`<article class="pkg${pk.length>1&&i===pk.length-1?' top':''}"><h4>${h(x.name)}</h4><div class="price">${h(x.price)}</div><ul>${String(x.perks||'').split(';').map(s=>s.trim()).filter(Boolean).map(s=>`<li>${h(s)}</li>`).join('')}</ul><a class="btn" href="https://t.me/Aleksus_06" target="_blank" rel="noopener">Стать партнёром ↗</a></article>`).join('');
+ $('mapList').innerHTML=DATA.maps.length?DATA.maps.map(x=>`<div class="map">${h(x.name)}${x.note?`<small>${h(x.note)}</small>`:''}</div>`).join(''):'<p class="note" style="margin:0;grid-column:1/-1">Карты будут объявлены организаторами.</p>';
+ $('mapsNote').hidden=!DATA.mapsNote;$('mapsNote').textContent=DATA.mapsNote||'';
+ $('prizeList').innerHTML=DATA.prizes.map(x=>`<li><span>${h(x.place)}</span><span>${h(x.sum)}</span></li>`).join('');
+ $('prizeNote').hidden=DATA.prizes.length>0;
+ $('schedList').innerHTML=DATA.schedule.map(x=>`<li><span>${h(x.stage)}</span><span>${h(x.when)}</span></li>`).join('');
+ $('teamCount').textContent=T.length?`В сетке команд: ${T.length} из ${c.size}.`+(adm&&DATA.teams.length>c.size?` Лишние (${DATA.teams.length-c.size}) в сетку не попадут.`:''):'Список появится после подтверждения участников.';
+ $('teamList').innerHTML=T.map((x,i)=>`<div class="team"><b>${i+1}</b><span>${h(x)}</span></div>`).join('');
+ const box=$('bracketBox');
+ if(T.length<2){box.innerHTML='<div class="notice"><div><strong>Сетка и расписание матчей</strong><br>Появятся на этой странице после подтверждения списка участников.</div></div>';return}
+ if(c.format==='roundrobin'){box.innerHTML=renderRR(T,adm);return}
+ const B=buildBracket();
+ const scHtml=sc=>{if(!sc)return'';const tp=/^т\.?\s*п\.?$|^tp$|тех/i.test(String(sc));return`<div class="sc${tp?' tp':''}">${h(tp?'ТП':sc)}</div>`};
+ const mkBt=(tm,s,r,i)=>`<button class="bt${tm?'':' empty'}${B.rounds[r].ms[i].wi===s?' win':''}" data-r="${r}" data-m="${i}" data-s="${s}"${adm&&tm&&B.rounds[r].ms[i].a&&B.rounds[r].ms[i].b?'':' disabled'}${tm?` title="${h(tm)}"`:''}>${tm?h(tm):'—'}</button>`;
+ const desk='<div class="bwrap bdesk">'+B.rounds.map((R,r)=>`<div class="bcol"><h3>${stageName(R.n)} · BO${boFor(R.n,c)}</h3><div class="bms">`+R.ms.map((m,i)=>`<div class="bm">${mkBt(m.a,0,r,i)}${mkBt(m.b,1,r,i)}${scHtml(m.sc)}</div>`).join('')+'</div></div>').join('')+
+  `<div class="champ"><small>Чемпион</small>${B.champ?h(B.champ):'Определится в финале'}</div></div>`;
+ // На телефоне — раунды аккордеоном (не огромная горизонтальная/вертикальная сетка)
+ const openIdx=B.rounds.findIndex(R=>R.ms.some(m=>m.a&&m.b&&m.wi===null));
+ const mob='<div class="bmob">'+B.rounds.map((R,r)=>{
+   const done=R.ms.filter(m=>m.wi!==null).length,total=R.ms.length,isOpen=r===(openIdx>=0?openIdx:B.rounds.length-1);
+   return `<details class="bmob-round"${isOpen?' open':''}><summary>${stageName(R.n)} · BO${boFor(R.n,c)} <span>${done}/${total}</span></summary><div class="bmob-list">`+
+    R.ms.map((m,i)=>`<div class="bm">${mkBt(m.a,0,r,i)}${mkBt(m.b,1,r,i)}${scHtml(m.sc)}</div>`).join('')+
+    '</div></details>'}).join('')+
+  `<div class="bmob-champ"><small>Чемпион</small>${B.champ?h(B.champ):'Определится в финале'}</div></div>`;
+ box.innerHTML=(adm?'<p class="note" style="margin:0 0 12px">Нажмите на победителя матча. Можно указать счёт или поставить техническое поражение сопернику. Повторное нажатие снимает результат.</p>':'')+desk+mob}
+
+let pendingMatch=null;
+function applyMatchResult(k,s,sc,r,m){
+ DATA.results[k]=sc?{w:s,sc}:{w:s};
+ if(r!==undefined){let mm=m;for(let q=r+1;q<8;q++){mm>>=1;delete DATA.results[q+'-'+mm]}}
+ saveDraft();renderAll()}
+function openMatchDlg(winnerName,loserName,k,s,r,m){
+ pendingMatch={k,s,r,m};
+ $('msInfo').innerHTML='Победитель: <strong style="color:#fff">'+h(winnerName)+'</strong>'+(loserName?'<br>Соперник: '+h(loserName):'');
+ $('msScore').value='';
+ openD($('msDlg'));
+ setTimeout(()=>{try{$('msScore').focus()}catch(e){}},50)}
+$('msCancel').onclick=()=>{pendingMatch=null;closeD($('msDlg'))};
+$('msOk').onclick=()=>{if(!pendingMatch)return;const{k,s,r,m}=pendingMatch;const sc=($('msScore').value||'').trim().slice(0,12);pendingMatch=null;closeD($('msDlg'));applyMatchResult(k,s,sc,r,m)};
+$('msTP').onclick=()=>{if(!pendingMatch)return;const{k,s,r,m}=pendingMatch;pendingMatch=null;closeD($('msDlg'));applyMatchResult(k,s,'ТП',r,m)};
+$('msScore').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('msOk').click()}});
+
+$('bracketBox').addEventListener('click',e=>{
+ const b=e.target.closest('.bt');if(!b||b.disabled||!isAdmin())return;
+ const s=+b.dataset.s;let k,r,m,winnerName=b.textContent.trim(),loserName='';
+ if(b.dataset.rr){
+  k='rr:'+b.dataset.rr;
+  const parts=b.dataset.rr.split('-'),i=+parts[0],j=+parts[1],T=DATA.teams.slice(0,DATA.cfg.size);
+  winnerName=T[s?j:i]||winnerName;loserName=T[s?i:j]||'';
+ }else{
+  r=+b.dataset.r;m=+b.dataset.m;k=r+'-'+m;
+  const B=buildBracket(),match=B.rounds[r]&&B.rounds[r].ms[m];
+  if(match){winnerName=(s?match.b:match.a)||winnerName;loserName=(s?match.a:match.b)||''}
+ }
+ if(resW(DATA.results[k])===s){delete DATA.results[k];if(r!==undefined){let mm=m;for(let q=r+1;q<8;q++){mm>>=1;delete DATA.results[q+'-'+mm]}}saveDraft();renderAll();return}
+ openMatchDlg(winnerName,loserName,k,s,r,m)});
+
+/* ===== Редактор ===== */
+const ed=$('edDlg'),inb=$('inbDlg'),lines=s=>s.split('\n').map(x=>x.trim()).filter(Boolean),pair=l=>{const i=l.indexOf('|');return i<0?[l,'']:[l.slice(0,i).trim(),l.slice(i+1).trim()]};
+function openEditPanel(){
+ if(!ed){alert('Диалог редактирования не найден. Обновите страницу (Ctrl+F5).');return}
+ const c=DATA.cfg||{};
+ try{
+  $('edRegOpen').value=DATA.regOpen?'1':'0';$('edRegMax').value=DATA.regMax||0;
+  $('edRegUntil').value=fmtRuDate(DATA.regUntil).replace(/\s*МСК$/,'');
+  $('edMaps').value=(DATA.maps||[]).map(x=>[x.name,x.note].join(' | ')).join('\n');$('edMapsNote').value=DATA.mapsNote||'';$('edPrivOrg').value=DATA.privOrg||'';$('edPrivContact').value=DATA.privContact||'';$('edPrivKeep').value=DATA.privRetention||'';
+  $('edSize').value=c.size||64;$('edFmt').value=c.format||'single';$('edBo').value=c.bo||1;$('edBoSemi').value=c.boSemi||1;$('edBoFinal').value=c.boFinal||1;
+  $('edNews').value=(DATA.news||[]).map(n=>n.title+' | '+n.text).join('\n');
+  $('edPrizes').value=(DATA.prizes||[]).map(x=>x.place+' | '+x.sum).join('\n');
+  $('edSched').value=(DATA.schedule||[]).map(x=>x.stage+' | '+x.when).join('\n');
+  $('edStreams').value=(DATA.streams||[]).map(s=>[s.title,s.url,s.when].join(' | ')).join('\n');
+  $('edPartners').value=(DATA.partners||[]).map(x=>[x.name,x.url].join(' | ')).join('\n');
+  $('edPkgs').value=(DATA.packages||[]).map(x=>[x.name,x.price,x.perks].join(' | ')).join('\n');
+  $('edDonate').value=DATA.donateUrl||'';
+  $('edTeams').value=(DATA.teams||[]).join('\n');
+  $('edBlacklist').value=(DATA.blacklist||[]).map(b=>b.reason?b.name+' | '+b.reason:b.name).join('\n');
+  $('edRules').value=(DATA.rules||[]).map(r=>r.title+' | '+r.text).join('\n');
+  openD(ed);
+ }catch(err){console.error(err);alert('Не удалось открыть редактор: '+(err.message||err))}
+}
+$('edSave').onclick=()=>{
+ const c={size:+$('edSize').value,format:$('edFmt').value,bo:+$('edBo').value,boSemi:+$('edBoSemi').value,boFinal:+$('edBoFinal').value};
+ if(c.format==='roundrobin'&&c.size>16){alert('Круговой формат доступен для 8 и 16 команд.');return}
+ const teams=lines($('edTeams').value).slice(0,64),was=JSON.stringify([DATA.teams,DATA.cfg.size,DATA.cfg.format]);
+ DATA.news=lines($('edNews').value).map(l=>{const[a,b]=pair(l);return{title:a,text:b}});
+ DATA.prizes=lines($('edPrizes').value).map(l=>{const[a,b]=pair(l);return{place:a,sum:b}});
+ DATA.schedule=lines($('edSched').value).map(l=>{const[a,b]=pair(l);return{stage:a,when:b}});
+ const parts=l=>l.split('|').map(x=>x.trim());
+ DATA.streams=lines($('edStreams').value).map(l=>{const a=parts(l);return{title:a[0],url:a[1]||'',when:a[2]||''}});
+ DATA.partners=lines($('edPartners').value).map(l=>{const a=parts(l);return{name:a[0],url:a[1]||''}});
+ DATA.packages=lines($('edPkgs').value).map(l=>{const a=parts(l);return{name:a[0],price:a[1]||'',perks:a[2]||''}});
+ DATA.donateUrl=$('edDonate').value.trim();
+ DATA.maps=lines($('edMaps').value).map(l=>{const a=parts(l);return{name:a[0],note:a[1]||''}}).filter(x=>x.name);DATA.mapsNote=$('edMapsNote').value.trim();DATA.regAuto=true;DATA.checkinUntil='';DATA.privOrg=$('edPrivOrg').value.trim();DATA.privContact=$('edPrivContact').value.trim();DATA.privRetention=$('edPrivKeep').value.trim();
+ DATA.regOpen=$('edRegOpen').value==='1';DATA.regMax=Math.max(0,parseInt($('edRegMax').value,10)||0);DATA.regUntil=parseRuDate($('edRegUntil').value)
+ DATA.teams=teams;if(JSON.stringify([teams,c.size,c.format])!==was)DATA.results={};
+ DATA.blacklist=lines($('edBlacklist').value).map(l=>{const[a,b]=pair(l);return{name:a,reason:b||'',at:Date.now()}}).filter(x=>x.name);
+ DATA.rules=lines($('edRules').value).map(l=>{const[a,b]=pair(l);return{title:a,text:b||''}}).filter(x=>x.title);
+ DATA.cfg=c;saveDraft();renderAll();closeD(ed)};
+$('edClose').onclick=()=>closeD(ed);
+$('edReset').onclick=()=>{DRAFT=null;try{localStorage.removeItem('draft')}catch(e){}closeD(ed);renderAll()};
+$('edDl').onclick=()=>{
+ const blob=new Blob([JSON.stringify(DATA,null,2)],{type:'application/json'});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');
+ a.href=url;a.download='site-data.json';a.style.display='none';
+ document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),1500);
+ alert('Json успешно загружен\n\nJson загружен в папку «Загрузки» (Downloads) вашего браузера.\nФайл: site-data.json');
+};
+
+/* ===== Приём заявок: состояние ===== */
+function renderReg(){
+ const r=REGST;if(!API||!r)return;
+ $('regForm').hidden=!r.open||!$('regDone').hidden;$('regClosed').hidden=r.open;
+ if(!r.open)$('regClosed').querySelector('span').textContent={closed:'Приём заявок закрыт.',full:'Приём заявок закрыт: сетка заполнена, свободных мест нет.',cap:'Приём заявок закрыт: набрано максимальное число заявок.',expired:'Приём заявок завершён.'}[r.reason]||'Приём заявок закрыт.';
+ $('regInfo').textContent=r.open?[r.left!=null?'Свободных мест в сетке: '+r.left+'.':'',r.until?'Приём до '+fmtRuDate(r.until)+'.':''].filter(Boolean).join(' '):'';
+}
+const SITE_TZ='Europe/Moscow'; // все даты сайта — по Москве (UTC+3, без перехода на летнее время)
+const fmtRuDate=v=>{const d=v?new Date(v):null;return d&&!isNaN(d)?d.toLocaleString('ru-RU',{timeZone:SITE_TZ,day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}).replace(',','')+' МСК':''};
+const toLocal=iso=>{const d=iso?new Date(iso):null;return d&&!isNaN(d)?d.toLocaleString('sv-SE',{timeZone:SITE_TZ,hour12:false}).slice(0,16).replace(' ','T'):''};
+const fromLocal=v=>{if(!v)return'';const d=new Date((v.length===16?v+':00':v)+'+03:00');return isNaN(d)?'':d.toISOString()};
+const parseRuDate=v=>{
+ v=String(v||'').trim().replace(/\s*МСК$/i,'');if(!v)return'';
+ {const dg=v.replace(/\D/g,'');if(/^\d+$/.test(v)&&(dg.length===8||dg.length===12))v=dg.slice(0,2)+'.'+dg.slice(2,4)+'.'+dg.slice(4,8)+(dg.length===12?' '+dg.slice(8,10)+':'+dg.slice(10,12):'')}
+ let m=v.match(/^(\d{1,2})[./](\d{1,2})[./](\d{4})(?:[ T](\d{1,2}):(\d{2}))?$/);
+ if(m){const d=new Date(Date.UTC(+m[3],+m[2]-1,+m[1],+(m[4]||0)-3,+(m[5]||0)));return isNaN(d)?'':d.toISOString()}
+ if(/^\d{4}-\d{2}-\d{2}$/.test(v))v+='T00:00:00+03:00';
+ const d=new Date(v);return isNaN(d)?'':d.toISOString()
+};
+function maskRuDateTime(el){
+ el.addEventListener('input',()=>{
+  const d=el.value.replace(/\D/g,'').slice(0,12);let o='';
+  for(let i=0;i<d.length;i++){if(i===2||i===4)o+='.';if(i===8)o+=' ';if(i===10)o+=':';o+=d[i]}
+  el.value=o});
+}
+maskRuDateTime($('edRegUntil'));
+async function pullSite(){const d=await api('/data');if(d.ok&&d.site){BASE=d.site;REGST=d.reg||null;renderReg();renderAll()}}
+function showDone(r){
+ $('rdTitle').textContent=r.status==='accepted'?'Команда принята в турнир':'Заявка отправлена';
+ $('rdText').textContent=r.status==='accepted'?'Место в сетке закреплено автоматически. Дополнительно ничего делать не нужно — вы зарегистрированы.':'Заявка получена.';
+ $('rdLink').parentElement.hidden=true;
+ $('regDone').hidden=false;$('regForm').hidden=true;$('regDone').scrollIntoView({behavior:'smooth',block:'center'})}
+$('rdCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('rdLink').value);$('rdCopy').textContent='Скопировано'}catch(e){$('rdLink').select()}};
+async function refreshReg(){const d=await api('/data');if(d.ok){REGST=d.reg||null;renderReg()}}
+// regBtn: только через делегирование на adminbar (иначе двойной toggle при клике)
+
+/* ===== Защита формы от ботов: небольшая вычислительная задача (proof-of-work) ===== */
+const K256=new Int32Array(64),H256=new Int32Array(8),W256=new Int32Array(64);
+(()=>{let n=2,c=0,d=0;while(c<64){let pr=1;for(let i=2;i*i<=n;i++)if(n%i===0){pr=0;break}if(pr){K256[c++]=(Math.pow(n,1/3)%1)*4294967296|0;if(d<8)H256[d++]=(Math.pow(n,.5)%1)*4294967296|0}n++}})();
+function h0(B){ /* один блок SHA-256, возвращает первые 32 бита хэша */
+ for(let i=0;i<16;i++)W256[i]=(B[i*4]<<24)|(B[i*4+1]<<16)|(B[i*4+2]<<8)|B[i*4+3];
+ for(let i=16;i<64;i++){const a=W256[i-15],b=W256[i-2];W256[i]=(W256[i-16]+((a>>>7|a<<25)^(a>>>18|a<<14)^(a>>>3))+W256[i-7]+((b>>>17|b<<15)^(b>>>19|b<<13)^(b>>>10)))|0}
+ let a=H256[0],b=H256[1],c=H256[2],d=H256[3],e=H256[4],f=H256[5],g=H256[6],h=H256[7];
+ for(let i=0;i<64;i++){const t1=(h+((e>>>6|e<<26)^(e>>>11|e<<21)^(e>>>25|e<<7))+((e&f)^(~e&g))+K256[i]+W256[i])|0,t2=(((a>>>2|a<<30)^(a>>>13|a<<19)^(a>>>22|a<<10))+((a&b)^(a&c)^(b&c)))|0;h=g;g=f;f=e;e=(d+t1)|0;d=c;c=b;b=a;a=(t1+t2)|0}
+ return(H256[0]+a)|0}
+function solvePow(nonce,bits){return new Promise(res=>{
+ const pre=new TextEncoder().encode(nonce+':'),B=new Uint8Array(64);let n=0;
+ const step=()=>{const t=performance.now();
+  while(performance.now()-t<12){
+   B.fill(0,pre.length);B.set(pre);const s=String(n),len=pre.length+s.length;
+   for(let i=0;i<s.length;i++)B[pre.length+i]=s.charCodeAt(i);
+   B[len]=128;const L=len*8;B[62]=(L>>8)&255;B[63]=L&255;
+   if(Math.clz32(h0(B))>=bits){res(n);return}
+   n++}
+  setTimeout(step,0)};
+ step()})}
+let POWP=null;
+function prepPow(){POWP=(async()=>{
+ const c=await api('/challenge');if(!c.ok)return{err:c.error||'Не удалось получить задачу защиты.'};
+ const t0=Date.now(),counter=await solvePow(c.nonce,c.bits),wait=3200-(Date.now()-t0);
+ if(wait>0)await new Promise(r=>setTimeout(r,wait));
+ return{token:c.token,counter}})()}
+['rTeam','rCap','rContact','rRoster'].forEach(i=>$(i).addEventListener('focus',()=>{if(!POWP)prepPow()}));
+['crLogin','crPass','crName','crContact','crEmail','crTeam'].forEach(i=>$(i).addEventListener('focus',()=>{if(!POWP)prepPow()}));
+
+/* ===== Заявки ===== */
+const stLabel=s=>s==='accepted'?'Принята':s==='rejected'?'Отклонено':(DATA.regAuto?'В очереди':'Ждёт проверки');
+function renderInbox(){$('inbList').innerHTML=REGS.length?REGS.map(r=>`<div class="reg"><div><strong>${h(r.team)}</strong> <span class="st ${h(r.status)}">${stLabel(r.status)}</span> <span class="st ${r.confirmed?'cf':''}">${r.confirmed?'✓ Капитан подтвердил':'Ждёт подтверждения'}</span></div><div>Капитан: ${h(r.captain)} · ${h(r.contact)}</div>${r.roster?`<pre>${h(r.roster)}</pre>`:''}<small class="hint">${fmtRuDate(r.at)}</small><div class="acts"><button class="linkbtn" data-a="ok" data-id="${h(r.id)}">Принять</button><button class="linkbtn" data-a="no" data-id="${h(r.id)}">Отклонить</button>${r.confirmed?'':`<button class="linkbtn" data-a="link" data-id="${h(r.id)}">Ссылка подтверждения</button>`}<button class="linkbtn" data-a="del" data-id="${h(r.id)}">Удалить</button></div></div>`).join(''):'<p class="hint">Заявок пока нет. Как только команды начнут регистрироваться — они появятся здесь.</p>'}
+async function loadRegs(){const r=await api('/registrations');if(r.ok){REGS=r.items||[];const n=REGS.filter(x=>x.status==='new').length;$('inbN').textContent=n?'('+n+')':'';renderInbox()}}
+$('inbBtn').onclick=()=>{loadRegs();openD(inb)};
+$('inbPurge').onclick=async()=>{if(!confirm('Удалить ВСЕ заявки с контактами игроков? Команды в сетке останутся. Действие нельзя отменить.'))return;await api('/registrations',{method:'DELETE'});loadRegs()};
+$('inbClose').onclick=()=>closeD(inb);
+$('inbList').addEventListener('click',async e=>{
+ const b=e.target.closest('button[data-a]');if(!b)return;const id=b.dataset.id,a=b.dataset.a,r=REGS.find(x=>x.id===id);
+ if(a==='del'){if(!confirm('Удалить заявку?'))return;await api('/registrations/'+id,{method:'DELETE'})}
+ else if(a==='link'){const l=location.origin+location.pathname+'?confirm='+r.ctoken;try{await navigator.clipboard.writeText(l);b.textContent='Ссылка скопирована'}catch(x){prompt('Подтвердить действие на сайте — скопируйте ссылку и отправьте капитану:',l)}return}
+ else{if(a==='ok'&&r&&!r.confirmed&&!confirm('Капитан ещё не подтвердил участие. Принять всё равно?'))return;
+  if(a==='no'){b.textContent='Отклонено';b.style.color='#fff'}
+  const x=await api('/registrations/'+id,{method:'PATCH',body:{status:a==='ok'?'accepted':'rejected'}});if(!x.ok)alert(x.error||'Не удалось выполнить действие.')}
+ loadRegs();pullSite()});
+$('rGo').onclick=async()=>{const m=$('rMsg');m.textContent='';
+ const body={team:$('rTeam').value.trim(),captain:$('rCap').value.trim(),contact:$('rContact').value.trim(),roster:$('rRoster').value.trim(),web:$('rWeb').value};
+ if(body.team.length<2||!body.captain){m.textContent='Заполните название команды и имя капитана.';return}
+ if(!$('rOk').checked){m.textContent='Нужно согласие на обработку данных.';return}
+ if(!$('rTerms').checked){m.textContent='Нужно принять Пользовательское соглашение.';return}
+ body.consent=true;body.terms=true;
+ $('rGo').disabled=true;m.textContent='Проверка защиты…';
+ if(!POWP)prepPow();const pw=await POWP;POWP=null;
+ if(pw.err){$('rGo').disabled=false;m.textContent=pw.err;return}
+ body.pow={token:pw.token,counter:pw.counter};m.textContent='';
+ const r=await api('/register',{method:'POST',body});$('rGo').disabled=false;if(r.ok)pullSite();else if(r.status!==429)refreshReg();
+ if(r.ok){m.textContent='';showDone(r);['rTeam','rCap','rContact','rRoster'].forEach(i=>$(i).value='');$('rOk').checked=false;$('rTerms').checked=false}else m.textContent=r.error||'Не удалось отправить заявку.'};
+
+async function checkConfirm(){
+ const t=new URLSearchParams(location.search).get('confirm');if(!t||!API||!/^[a-f0-9]{32}$/.test(t))return;
+ const r=await api('/confirm?token='+t),box=$('cfTxt'),yes=$('cfYes');
+ if(!r.ok){box.textContent=r.error||'Ссылка недействительна.';yes.hidden=true}
+ else if(r.confirmed){box.textContent='Участие команды «'+r.team+'» уже подтверждено. Спасибо!';yes.hidden=true}
+ else{box.textContent='Вы подтверждаете, что вы капитан команды «'+r.team+'» и команда участвует в турнире.';yes.hidden=false;
+  yes.onclick=async()=>{yes.disabled=true;const x=await api('/confirm',{method:'POST',body:{token:t}});
+   if(x.ok){box.textContent='Участие подтверждено. Спасибо! Организаторы получили ваше подтверждение.';yes.hidden=true;history.replaceState(null,'',location.pathname)}
+   else{$('cfMsg').textContent=x.error||'Не удалось подтвердить.';yes.disabled=false}}}
+ openD($('cfDlg'))}
+$('cfNo').onclick=()=>closeD($('cfDlg'));
+
+/* ===== v2.0: уведомления, капитан, судья, рейтинг, архив ===== */
+async function loadNotifs(){
+ if(!API||!currentUser())return;
+ const r=await api('/notifications');
+ if(!r.ok)return;
+ const items=r.items||[];
+ const unread=items.filter(n=>!n.read).length;
+ const badge=$('notifBadge'),btn=$('notifBtn');
+ btn.hidden=false;
+ if(unread){badge.hidden=false;badge.textContent=unread>99?'99+':unread}else badge.hidden=true;
+ const list=$('notifList');
+ if(!items.length){list.innerHTML='<p class="empty">Нет уведомлений</p>';return}
+ list.innerHTML=items.map(n=>`<div class="notif-item${n.read?'':' unread'}" data-id="${n.id}">
+  <strong>${h(n.title)}</strong><div>${h(n.body||'')}</div>
+  <time>${fmtRuDate(n.created_at)}</time></div>`).join('');
+}
+$('notifBtn').onclick=async()=>{await loadNotifs();openD($('notifDlg'))};
+$('notifClose').onclick=()=>closeD($('notifDlg'));
+$('notifMarkAll').onclick=async()=>{await api('/notifications/read',{method:'POST',body:{all:true}});await loadNotifs()};
+
+// Капитанская панель
+let CAP_ROSTER=[];
+async function openCapPanel(){
+ if(!isCaptain()){alert('Доступно капитану или админу.');return}
+ if(!API){alert('Нужен запуск через server.js — иначе панель команды недоступна.');return}
+ const r=await api('/my-team');
+ if(!r.ok||!r.team){alert(r.error||'Команда не найдена. Сначала зарегистрируйте команду во вкладке «Аккаунт капитана».');return}
+ CAP_TEAM_ID=r.team.id||null;
+ $('capTeamName').value=r.team.name||'';
+ $('capLogo').value=r.team.logo||'';
+ if($('capLogoFile'))$('capLogoFile').value='';
+ CAP_ROSTER=Array.isArray(r.team.roster)?r.team.roster.slice():[];
+ renderCapRoster();
+ renderCapLogo();
+ // История матчей с фильтрами
+ const hist=await api('/team-history');
+ CAP_HISTORY=hist.ok&&Array.isArray(hist.items)?hist.items:[];
+ const rounds=[...new Set(CAP_HISTORY.map(m=>m.round))].sort((a,b)=>a-b);
+ $('capHistRound').innerHTML='<option value="">Все раунды</option>'+rounds.map(r=>`<option value="${r}">Раунд ${r}</option>`).join('');
+ renderCapHistory();
+ openD($('capDlg'));
+}
+
+let CAP_HISTORY=[], CAP_TEAM_ID=null;
+function renderCapHistory(){
+ const box=$('capHistory'); if(!box)return;
+ const q=($('capHistSearch')?.value||'').trim().toLocaleLowerCase('ru-RU');
+ const round=$('capHistRound')?.value||'', outcome=$('capHistOutcome')?.value||'';
+ const myTeamId=CAP_TEAM_ID;
+ const items=CAP_HISTORY.filter(m=>{
+  const opponent=(m.team1_id===myTeamId?m.team2_name:m.team1_name)||'';
+  const won=!!myTeamId&&m.winner_id===myTeamId;
+  return (!q||opponent.toLocaleLowerCase('ru-RU').includes(q))&&(!round||String(m.round)===round)&&(!outcome||(outcome==='win'?won:!won));
+ });
+ if(!items.length){box.innerHTML='<p class="empty">По выбранным фильтрам матчей нет</p>';return}
+ box.innerHTML=items.map(m=>{
+  const won=m.winner_id===myTeamId, status=m.status==='walkover'?'Технический результат':'Завершён';
+  return `<article class="judge-match" data-match-id="${m.id}">
+   <strong>${h(m.team1_name||'?')} vs ${h(m.team2_name||'?')}</strong>
+   <div>Раунд ${m.round} · Матч ${m.pos} · ${status}</div>
+   <div><b>${won?'Победа':'Поражение'}</b> · Победитель: ${h(m.winner_name||'—')} · Счёт: ${h(m.score||'—')}</div>
+   <div class="hint">Судья: ${h(m.judge_name||'не назначен')} · ${fmtRuDate(m.updated_at)}</div>
+   <div class="row" style="gap:8px;flex-wrap:wrap;margin-top:8px">
+    <button type="button" class="btn secondary cap-match-history" data-id="${m.id}">История изменений</button>
+    <button type="button" class="btn secondary cap-head-to-head" data-opponent="${m.team1_id===myTeamId?m.team2_id:m.team1_id}">Личные встречи</button>
+   </div>
+   <div class="cap-match-history-body" hidden></div>
+   <div class="cap-head-to-head-body" hidden></div>
+  </article>`;
+ }).join('');
+ box.querySelectorAll('.cap-head-to-head').forEach(btn=>btn.onclick=async()=>{
+  const body=btn.closest('.judge-match').querySelector('.cap-head-to-head-body');
+  if(!body.hidden){body.hidden=true;btn.textContent='Личные встречи';return}
+  body.hidden=false;body.innerHTML='<p class="hint">Загрузка…</p>';
+  const r=await api('/head-to-head?opponent_id='+encodeURIComponent(btn.dataset.opponent));
+  if(!r.ok){body.innerHTML='<p class="hint">'+h(r.error||'Статистика недоступна')+'</p>';return}
+  body.innerHTML=`<div style="border-top:1px solid var(--line);padding:8px 0;margin-top:8px"><b>Личные встречи: ${h(r.team)} — ${h(r.opponent)}</b><div>Матчей: ${r.total} · Победы вашей команды: ${r.myWins} · Победы соперника: ${r.opponentWins}</div>${r.items.length?r.items.map(x=>`<div class="hint">Раунд ${x.round}: ${h(x.team1_name||'?')} — ${h(x.team2_name||'?')} · ${h(x.score||'—')} · победитель: ${h(x.winner_name||'—')}</div>`).join(''):'<div class="hint">Ранее команды не встречались</div>'}</div>`;
+ });
+ box.querySelectorAll('.cap-match-history').forEach(btn=>btn.onclick=async()=>{
+  const body=btn.parentElement.querySelector('.cap-match-history-body');
+  if(!body.hidden){body.hidden=true;btn.textContent='История изменений';return}
+  body.hidden=false;body.innerHTML='<p class="hint">Загрузка…</p>';
+  const r=await api('/matches/'+btn.dataset.id+'/history');
+  if(!r.ok){body.innerHTML='<p class="hint">'+h(r.error||'История недоступна')+'</p>';return}
+  body.innerHTML=r.items.length?r.items.map(x=>`<div style="border-top:1px solid var(--line);padding:7px 0"><b>${h(({result_set:'Результат записан',result_edit:'Результат изменён',walkover:'Технический результат',status_change:'Изменён статус'})[x.action]||x.action)}</b><div class="hint">${h(x.actor_name||x.actor_login||'Система')} · ${fmtRuDate(x.at)}</div><div>${h(x.old_score||'—')} → ${h(x.new_score||'—')} · ${h(x.old_status||'—')} → ${h(x.new_status||'—')}</div>${x.note?`<div class="hint">Примечание: ${h(x.note)}</div>`:''}</div>`).join(''):'<p class="hint">Изменений пока нет</p>';
+ });
+}
+['capHistSearch','capHistRound','capHistOutcome'].forEach(id=>{const el=$(id);if(el)el.addEventListener(id==='capHistSearch'?'input':'change',renderCapHistory)});
+
+function renderCapRoster(){
+ const box=$('capRoster');
+ box.innerHTML=CAP_ROSTER.map((p,i)=>`<div class="roster-row">
+  <input placeholder="Имя" value="${h(p.name||'')}" data-i="${i}" data-f="name">
+  <input placeholder="Игровой ник" value="${h(p.nick||'')}" data-i="${i}" data-f="nick">
+  <input class="wide" placeholder="Роль / позиция (необязательно)" value="${h(p.role||'')}" data-i="${i}" data-f="role">
+  <textarea class="wide" rows="2" placeholder="Краткая информация об игроке (необязательно)" data-i="${i}" data-f="bio">${h(p.bio||'')}</textarea>
+  <button type="button" data-del="${i}" aria-label="Удалить">Удалить игрока</button></div>`).join('');
+ box.querySelectorAll('[data-f]').forEach(inp=>inp.oninput=()=>{const i=+inp.dataset.i,f=inp.dataset.f;CAP_ROSTER[i][f]=inp.value});
+ box.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{CAP_ROSTER.splice(+b.dataset.del,1);renderCapRoster()});
+}
+function renderCapLogo(){
+ const v=$('capLogo').value.trim(),prev=$('capLogoPrev'),ok=$('capLogoOk');
+ if(v&&(/^https?:\/\//.test(v)||v.startsWith('data:image'))){
+  prev.innerHTML=`<img src="${h(v)}" alt="logo" style="max-height:64px;max-width:120px;border:1px solid var(--line);border-radius:8px">`;
+  if(ok)ok.hidden=false;
+ }else{
+  prev.innerHTML='';
+  if(ok)ok.hidden=true;
+ }
+}
+$('capLogo').oninput=renderCapLogo;
+if($('capLogoFile'))$('capLogoFile').onchange=function(){
+ const f=this.files&&this.files[0]; if(!f)return;
+ const okTypes=['image/jpeg','image/png'];
+ if(!okTypes.includes(f.type)&&!/\.(jpe?g|png)$/i.test(f.name||'')){
+  alert('Можно только JPEG или PNG');
+  this.value='';
+  return;
+ }
+ if(f.size>350000){alert('Файл слишком большой (макс. ~300 КБ)');this.value='';return}
+ const reader=new FileReader();
+ reader.onload=()=>{
+  $('capLogo').value=reader.result;
+  renderCapLogo();
+ };
+ reader.onerror=()=>alert('Не удалось прочитать файл');
+ reader.readAsDataURL(f);
+};
+$('capAddPlayer').onclick=()=>{if(CAP_ROSTER.length>=12)return;CAP_ROSTER.push({name:'',nick:''});renderCapRoster()};
+$('capSave').onclick=async()=>{
+ const r=await api('/my-team',{method:'PUT',body:{logo:$('capLogo').value.trim(),roster:CAP_ROSTER.filter(p=>p.name||p.nick)}});
+ if(r.ok){alert('Сохранено');closeD($('capDlg'));loadNotifs()}else alert(r.error||'Ошибка');
+};
+if($('capInvite'))$('capInvite').onclick=async()=>{
+ const r=await api('/my-team/invite',{method:'POST',body:{}});
+ const out=$('capInviteOut');
+ if(r.ok){const link=location.origin+(r.path||('/#invite='+r.token));out.hidden=false;out.textContent=link;try{await navigator.clipboard.writeText(link);out.textContent=link+' (скопировано)'}catch(e){}}
+ else alert(r.error||'Ошибка');
+};
+$('capClose').onclick=()=>closeD($('capDlg'));
+/* handlers via delegation below */
+
+// Судейская панель
+async function openJudgePanel(){
+ if(!API){alert('Нужен запуск через server.js');return}
+ const u=currentUser();
+ if(!u||!canJudge()){alert('Доступно судье или админу.');return}
+ const r=await api('/my-matches');
+ const box=$('judgeList');
+ if(!box){alert('Панель судейства не найдена. Обновите страницу (Ctrl+F5).');return}
+ if(!r.ok){box.innerHTML='<p class="empty">'+(r.error||'Ошибка')+'</p>';openD($('judgeDlg'));return}
+ const items=r.items||[];
+ if(!items.length){box.innerHTML='<p class="empty">Нет назначенных матчей</p>';openD($('judgeDlg'));return}
+ const stLabel={pending:'Ожидает',live:'Идёт',done:'Завершён',walkover:'W.O.'};
+ box.innerHTML=items.map(m=>`<div class="judge-match" data-id="${m.id}">
+  <h4>Раунд ${m.round} · Поз. ${m.pos} · ${stLabel[m.status]||m.status}</h4>
+  <div><strong>${h(m.team1_name||'TBD')}</strong> vs <strong>${h(m.team2_name||'TBD')}</strong></div>
+  ${m.status==='done'||m.status==='walkover'?`<div>Победитель: ${h(m.winner_name||'—')} · ${h(m.score||'')}</div>`:`
+  <div style="margin-top:10px;display:grid;gap:8px">
+   <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <button class="btn secondary j-live" type="button" data-id="${m.id}" data-st="live">Идёт сейчас</button>
+    <button class="btn secondary j-live" type="button" data-id="${m.id}" data-st="pending">Вернуть в ожидание</button>
+   </div>
+   <label>Победитель
+    <select class="j-winner"><option value="">—</option>
+     <option value="0">${h(m.team1_name||'Команда 1')}</option>
+     <option value="1">${h(m.team2_name||'Команда 2')}</option></select></label>
+   <label>Счёт<input class="j-score" placeholder="16:10" value="${h(m.score||'')}"></label>
+   <label>Подтверждение (ссылка/текст)<input class="j-confirm" placeholder="скрин или примечание"></label>
+   <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <button class="btn j-submit" type="button" data-id="${m.id}">Записать результат</button>
+    <button class="btn secondary j-wo" type="button" data-id="${m.id}">Тех. поражение (W.O.)</button>
+   </div>
+  </div>`}
+ </div>`).join('');
+ box.querySelectorAll('.j-live').forEach(btn=>btn.onclick=async()=>{
+  const x=await api('/matches/'+btn.dataset.id+'/status',{method:'POST',body:{status:btn.dataset.st}});
+  if(x.ok)openJudgePanel();else alert(x.error||'Ошибка');
+ });
+ box.querySelectorAll('.j-submit').forEach(btn=>btn.onclick=async()=>{
+  const card=btn.closest('.judge-match');
+  const winner=card.querySelector('.j-winner').value;
+  if(winner!=='0'&&winner!=='1'){alert('Выберите победителя');return}
+  const score=card.querySelector('.j-score').value;
+  const confirm=card.querySelector('.j-confirm').value;
+  btn.disabled=true;
+  const x=await api('/matches/'+btn.dataset.id+'/result',{method:'POST',body:{winner:+winner,score,confirm}});
+  btn.disabled=false;
+  if(x.ok){alert('Результат записан');openJudgePanel();if(typeof pullSite==='function')pullSite();else if(typeof renderAll==='function')renderAll()}else alert(x.error||'Ошибка');
+ });
+ box.querySelectorAll('.j-wo').forEach(btn=>btn.onclick=async()=>{
+  const card=btn.closest('.judge-match');
+  const winner=card.querySelector('.j-winner').value;
+  if(winner!=='0'&&winner!=='1'){alert('Выберите победителя (кто проходит)');return}
+  if(!confirm('Записать техническое поражение?'))return;
+  const x=await api('/matches/'+btn.dataset.id+'/result',{method:'POST',body:{winner:+winner,score:'W.O.',walkover:true}});
+  if(x.ok){alert('W.O. записан');openJudgePanel();if(typeof pullSite==='function')pullSite()}else alert(x.error||'Ошибка');
+ });
+ openD($('judgeDlg'));
+}
+if($('judgeClose'))$('judgeClose').onclick=()=>closeD($('judgeDlg'));
+
+// Рейтинг и архив
+async function loadRatings(){
+ if(!API){return}
+ const r=await api('/ratings');
+ const tb=$('rateBody');
+ if(!r.ok||!r.items||!r.items.length){tb.innerHTML='<tr><td colspan="5" class="empty">Пока нет данных рейтинга</td></tr>';return}
+ tb.innerHTML=r.items.map((t,i)=>`<tr><td>${i+1}</td><td>${h(t.name)}</td><td>${t.wins}</td><td>${t.losses}</td><td><strong>${t.rating}</strong></td></tr>`).join('');
+}
+async function loadArchive(){
+ if(!API)return;
+ const r=await api('/archive');
+ if(!r.ok)return;
+ const mvp=$('mvpBox'),ch=$('champList'),ar=$('archList');
+ if(r.mvp&&r.mvp.name){mvp.hidden=false;mvp.innerHTML=`<strong>MVP турнира:</strong> ${h(r.mvp.name)}${r.mvp.team?' ('+h(r.mvp.team)+')':''}${r.mvp.note?' — '+h(r.mvp.note):''}`}
+ else mvp.hidden=true;
+ ch.innerHTML=(r.champions||[]).length?(r.champions||[]).map(c=>`<div class="champ-card"><strong>🏆 ${h(c.team)}</strong> <span style="color:var(--muted)">${h(c.date||'')}</span>${c.note?'<div>'+h(c.note)+'</div>':''}</div>`).join(''):'<p class="empty">Чемпионы появятся после завершения турнира</p>';
+ ar.innerHTML=(r.archive||[]).length?(r.archive||[]).map(a=>`<div class="champ-card"><strong>${h(a.title)}</strong> <span style="color:var(--muted)">${h(a.date||'')}</span><div style="margin-top:6px;color:var(--muted)">${h(a.text||'')}</div></div>`).join(''):'';
+}
+
+// Вкладки регистрации
+function setRegTab(tab){
+ const quick=tab!=='captain';
+ $('regForm').hidden=!quick;
+ $('capRegForm').hidden=quick;
+ $('tabQuick').classList.toggle('active',quick);
+ $('tabCaptain').classList.toggle('active',!quick);
+}
+$('tabQuick').onclick=()=>setRegTab('quick');
+$('tabCaptain').onclick=()=>setRegTab('captain');
+
+// Регистрация капитана
+$('crGo').onclick=async()=>{
+ const m=$('crMsg');m.textContent='';
+ if(!$('crOk').checked){m.textContent='Нужно согласие на обработку данных.';return}
+ if(!$('crTerms').checked){m.textContent='Нужно принять Пользовательское соглашение.';return}
+ const login=$('crLogin').value.trim(),pass=$('crPass').value,name=$('crName').value.trim(),contact=$('crContact').value.trim(),email=$('crEmail').value.trim(),team=$('crTeam').value.trim();
+ if(login.length<3){m.textContent='Логин от 3 символов.';return}
+ if(pass.length<8){m.textContent='Пароль от 8 символов.';return}
+ if(!team||!contact){m.textContent='Укажите команду и контакт.';return}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){m.textContent='Укажите корректный email.';return}
+ if(!API){m.textContent='Нужен запуск через server.js';return}
+ $('crGo').disabled=true;m.textContent='Проверка защиты…';
+ if(!POWP)prepPow();const pw=await POWP;POWP=null;
+ if(pw.err){$('crGo').disabled=false;m.textContent=pw.err;return}
+ m.textContent='Создание аккаунта…';
+ const r=await api('/register-captain',{method:'POST',body:{login,pass,name:name||login,contact,email,team,inviteCode:$('crInvite').value.trim(),consent:true,terms:true,pow:{token:pw.token,counter:pw.counter},web:$('crWeb').value}});
+ $('crGo').disabled=false;
+ if(r.ok){
+  m.textContent='';
+  $('regDone').hidden=false;$('regForm').hidden=true;$('capRegForm').hidden=true;$('regTabs').hidden=true;
+  $('rdTitle').textContent='Аккаунт капитана создан';
+  $('rdText').textContent=r.need_email_verify?(r.message||'Готово.'):(r.message||'Готово.')+' Войдите логином «'+login+'», затем откройте «Моя команда».';
+  $('rdLink').parentElement.hidden=true;
+  $('regDone').scrollIntoView({behavior:'smooth',block:'center'});
+  ['crLogin','crPass','crName','crContact','crEmail','crTeam','crWeb'].forEach(i=>$(i).value='');$('crOk').checked=false;$('crTerms').checked=false;
+ }else m.textContent=r.error||'Не удалось создать аккаунт.';
+};
+
+// v3.3 — конструктор и управление дополнительными турнирами
+$('tournamentBtn').onclick=async()=>{if(!isAdmin())return;SELECTED_TOURNAMENT=null;$('tnSelected').textContent='не выбран';$('tnExportBtn').hidden=true;$('tnMsg').textContent='';$('tnTeams').value='';await refreshTournamentManage();$('tournamentDlg').showModal()};
+$('tnClose').onclick=()=>$('tournamentDlg').close();
+$('tnExportBtn').onclick=()=>{if(SELECTED_TOURNAMENT)window.location.href='/api/tournaments/'+SELECTED_TOURNAMENT+'/export.csv'};
+async function refreshTournamentManage(){const r=await api('/tournaments');const box=$('tnManageList');if(!r.ok){box.textContent=r.error||'Ошибка';return}box.innerHTML=r.items.map(t=>`<div class="judge-match"><b>${h(t.name)}</b><div class="profile-muted">ID ${t.id} · ${t.format} · ${t.team_count}/${t.size} команд · ${t.status}</div><button class="btn secondary tn-select" data-id="${t.id}" type="button" style="margin-top:8px">Выбрать</button></div>`).join('')||'<p class="empty">Турниров пока нет.</p>';box.querySelectorAll('.tn-select').forEach(b=>b.onclick=async()=>{SELECTED_TOURNAMENT=+b.dataset.id;$('tnExportBtn').hidden=false;const d=await api('/tournaments/'+SELECTED_TOURNAMENT);$('tnSelected').textContent=d.ok?d.tournament.name:'ID '+SELECTED_TOURNAMENT;$('tnMsg').textContent=d.ok?`Участников: ${d.teams.length}. Матчей: ${d.matches.length}.`:(d.error||'Ошибка');await loadTournamentRequests()})}
+async function loadTournamentRequests(){const box=$('tnRequests');if(!SELECTED_TOURNAMENT){box.innerHTML='';return}const [a,p,d,u,hist]=await Promise.all([api('/tournaments/'+SELECTED_TOURNAMENT+'/applications'),api('/tournaments/'+SELECTED_TOURNAMENT+'/appeals'),api('/tournaments/'+SELECTED_TOURNAMENT),api('/users'),api('/tournaments/'+SELECTED_TOURNAMENT+'/history')]);const judges=u.ok?u.items.filter(x=>x.active&&['judge','senior_judge','owner','deputy_owner','chief_admin','admin'].includes(x.role)):[];let html='<h3>Назначение судей</h3>';if(d.ok&&d.matches.length){const playable=d.matches.filter(x=>x.team1_id&&x.team2_id);html+='<div class="grid2" style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><select id="tnMatchPick">'+playable.map(x=>`<option value="${x.id}" data-scheduled="${x.scheduled_at||''}">Матч ${x.round}.${x.pos}: ${h(x.team1_name)} — ${h(x.team2_name)}</option>`).join('')+'</select><select id="tnJudgePick">'+judges.map(x=>`<option value="${x.id}">${h(x.name||x.login)} (#${x.id})</option>`).join('')+'</select></div><button class="btn secondary" id="tnAssignJudge" type="button" style="margin-top:8px" '+(!judges.length?'disabled':'')+'>Назначить судью</button><label style="margin-top:12px">Дата и время матча<input id="tnMatchDate" type="datetime-local"></label><button class="btn secondary" id="tnSaveSchedule" type="button">Сохранить расписание</button><small class="hint">Оставьте дату пустой, чтобы снять назначенное время.</small>';}else html+='<p class="empty">Сначала сформируйте матчи.</p>';html+='<h3>Заявки команд</h3>';if(a.ok&&a.items.length){html+=a.items.map(x=>`<div class="judge-match"><b>${h(x.team_name)}</b> · ${h(x.captain_name||x.captain_login)} <small>${h(x.status)}</small>${x.status==='pending'?`<div class="row"><button class="btn tn-app-decision" data-id="${x.id}" data-status="approved">Одобрить</button><button class="btn secondary tn-app-decision" data-id="${x.id}" data-status="rejected">Отклонить</button></div>`:''}</div>`).join('')}else html+='<p class="empty">Новых заявок нет или нет прав для просмотра.</p>';html+='<h3>Апелляции</h3>';if(p.ok&&p.items.length){html+=p.items.map(x=>`<div class="judge-match"><b>Матч ${x.match_id} · ${h(x.team_name)}</b><p>${h(x.reason)}</p><small>${h(x.status)}</small>${x.status==='open'?`<div class="row"><button class="btn appeal-decision" data-id="${x.id}" data-status="accepted">Удовлетворить</button><button class="btn secondary appeal-decision" data-id="${x.id}" data-status="rejected">Отклонить</button></div>`:''}</div>`).join('')}else html+='<p class="empty">Апелляций нет или нет прав для просмотра.</p>';html+='<h3>История турнира</h3>';if(hist.ok&&hist.items.length){html+=hist.items.map(x=>`<div class="judge-match"><b>${h(x.event.replaceAll('_',' '))}</b><p>${h(x.details||'')}</p><small>${h(x.actor_name||x.actor_login||'Система')} · ${fmtRuDate(x.created_at)}</small></div>`).join('')}else html+='<p class="empty">Событий пока нет.</p>';box.innerHTML=html;box.querySelector('#tnAssignJudge')?.addEventListener('click',async()=>{const x=await api('/tournaments/'+SELECTED_TOURNAMENT+'/matches/'+$('tnMatchPick').value+'/judge',{method:'POST',body:{judge_user_id:+$('tnJudgePick').value}});$('tnMsg').textContent=x.ok?'Судья назначен.':(x.error||'Ошибка');if(x.ok)await loadTournamentRequests();});const matchPick=box.querySelector('#tnMatchPick'),datePick=box.querySelector('#tnMatchDate');const syncScheduleInput=()=>{const ms=+(matchPick?.selectedOptions[0]?.dataset.scheduled||0);datePick.value=ms?new Date(ms-new Date(ms).getTimezoneOffset()*60000).toISOString().slice(0,16):''};matchPick?.addEventListener('change',syncScheduleInput);syncScheduleInput();box.querySelector('#tnSaveSchedule')?.addEventListener('click',async()=>{const raw=datePick.value;const scheduled_at=raw?new Date(raw).getTime():null;if(raw&&!Number.isFinite(scheduled_at)){$('tnMsg').textContent='Проверьте дату и время.';return}const x=await api('/tournaments/'+SELECTED_TOURNAMENT+'/matches/'+matchPick.value+'/schedule',{method:'PATCH',body:{scheduled_at}});$('tnMsg').textContent=x.ok?(scheduled_at?'Время матча сохранено.':'Время матча снято.'):(x.error||'Ошибка');if(x.ok)await loadTournamentRequests()});box.querySelectorAll('.tn-app-decision').forEach(b=>b.onclick=async()=>{const x=await api('/tournaments/'+SELECTED_TOURNAMENT+'/applications/'+b.dataset.id,{method:'PATCH',body:{status:b.dataset.status}});$('tnMsg').textContent=x.ok?'Решение по заявке сохранено.':(x.error||'Ошибка');await loadTournamentRequests();await refreshTournamentManage();loadTournaments()});box.querySelectorAll('.appeal-decision').forEach(b=>b.onclick=async()=>{const response=prompt('Комментарий к решению (необязательно):')||'';const x=await api('/tournaments/'+SELECTED_TOURNAMENT+'/appeals/'+b.dataset.id,{method:'PATCH',body:{status:b.dataset.status,response}});$('tnMsg').textContent=x.ok?'Апелляция рассмотрена.':(x.error||'Ошибка');await loadTournamentRequests()})}
+$('tnCreate').onclick=async()=>{const r=await api('/tournaments',{method:'POST',body:{name:$('tnName').value.trim(),format:$('tnFormat').value,size:+$('tnSize').value,bo:+$('tnBo').value}});$('tnMsg').textContent=r.ok?'Турнир создан. Теперь капитаны могут подать заявки; также можно добавить команды вручную.':(r.error||'Не удалось создать турнир');if(r.ok){$('tnName').value='';SELECTED_TOURNAMENT=r.id;await refreshTournamentManage();$('tnSelected').textContent='ID '+r.id;loadTournaments()}};
+$('tnAddTeams').onclick=async()=>{if(!SELECTED_TOURNAMENT){$('tnMsg').textContent='Сначала выберите турнир.';return}const teams=$('tnTeams').value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);const r=await api('/tournaments/'+SELECTED_TOURNAMENT+'/teams',{method:'POST',body:{teams}});$('tnMsg').textContent=r.ok?`Добавлено команд: ${r.added}.`:(r.error||'Ошибка добавления');if(r.ok){$('tnTeams').value='';await refreshTournamentManage();loadTournaments()}};
+$('tnGenerate').onclick=async()=>{if(!SELECTED_TOURNAMENT){$('tnMsg').textContent='Сначала выберите турнир.';return}if(!confirm('Сформировать матчи для выбранного турнира?'))return;const r=await api('/tournaments/'+SELECTED_TOURNAMENT+'/generate',{method:'POST',body:{}});$('tnMsg').textContent=r.ok?`Матчи сформированы: ${r.matches}.`:(r.error||'Ошибка');if(r.ok){await refreshTournamentManage();loadTournaments()}};
+
+// Админ: Управление
+async function openManage(){
+ if(!canManage()){alert('Недостаточно прав.');return}
+ if(!API){alert('Нужен запуск через server.js');return}
+ if(!$('manageDlg')){alert('Окно «Управление» не найдено. Обновите страницу (Ctrl+F5).');return}
+ if($('mgMsg'))$('mgMsg').textContent='';
+ if(typeof loadUsersList==='function')loadUsersList();
+ // подтянуть текущие mvp/champ
+ const arch=await api('/archive');
+ if(arch.ok){
+  if(arch.mvp){$('mgMvp').value=arch.mvp.name||'';$('mgMvpTeam').value=arch.mvp.team||'';$('mgMvpNote').value=arch.mvp.note||''}
+  if(arch.champions&&arch.champions[0]){$('mgChamp').value=arch.champions[0].team||'';$('mgChampNote').value=arch.champions[0].note||''}
+ }
+ // матчи + судьи
+ const [ms,us]=await Promise.all([api('/matches'),api('/users')]);
+ const judges=(us.ok&&us.items?us.items:[]).filter(u=>JUDGE_ROLES.includes(u.role));
+ const box=$('mgMatches');
+ if(!ms.ok||!ms.items||!ms.items.length){box.innerHTML='<p class="empty">Матчей нет — сначала заполните сетку и нажмите «Синхронизировать»</p>'}
+ else{
+  box.innerHTML=ms.items.slice(0,40).map(m=>`<div class="judge-match">
+   <div><strong>R${m.round}-${m.pos}</strong> ${h(m.team1_name||'TBD')} vs ${h(m.team2_name||'TBD')} · ${m.status}${m.judge_name?' · судья: '+h(m.judge_name):''}</div>
+   <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;align-items:center">
+    <select data-mid="${m.id}" class="mg-judge" style="flex:1;min-width:140px">
+     <option value="">— судья —</option>
+     ${judges.map(j=>`<option value="${j.id}" ${m.judge_id===j.id?'selected':''}>${h(j.name||j.login)} (${j.role})</option>`).join('')}
+    </select>
+    <button type="button" class="btn secondary mg-assign" data-mid="${m.id}" style="min-height:44px">Назначить</button>
+   </div></div>`).join('');
+  box.querySelectorAll('.mg-assign').forEach(btn=>btn.onclick=async()=>{
+   const sel=box.querySelector('select.mg-judge[data-mid="'+btn.dataset.mid+'"]');
+   const judge_id=sel&&sel.value?+sel.value:null;
+   const x=await api('/matches/'+btn.dataset.mid+'/assign',{method:'POST',body:{judge_id}});
+   $('mgMsg').textContent=x.ok?'Судья назначен':(x.error||'Ошибка');
+   if(x.ok)openManage();
+  });
+ }
+ openD($('manageDlg'));
+}
+if($('manageClose'))$('manageClose').onclick=()=>closeD($('manageDlg'));
+$('mgSync').onclick=async()=>{
+ const r=await api('/matches/sync',{method:'POST',body:{}});
+ $('mgMsg').textContent=r.ok?'Сетка синхронизирована с матчами':(r.error||'Ошибка');
+ if(r.ok)openManage();
+};
+if($('mgShuffle'))$('mgShuffle').onclick=async()=>{
+ if(!confirm('Перемешать порядок команд в сетке? Текущие результаты матчей будут сброшены.'))return;
+ const r=await api('/bracket/shuffle',{method:'POST',body:{}});
+ $('mgMsg').textContent=r.ok?'Жеребьёвка выполнена ('+(r.teams?r.teams.length:0)+' команд)':(r.error||'Ошибка');
+ if(r.ok){const d=await api('/data');if(d.ok&&d.site){BASE=d.site;DATA=Object.assign({},DATA,d.site);renderAll()}openManage()}
+};
+if($('mgDq'))$('mgDq').onclick=async()=>{
+ const team=$('mgDqTeam').value.trim();
+ if(!team){$('mgMsg').textContent='Укажите название команды';return}
+ if(!confirm('Дисквалифицировать «'+team+'»? Открытые матчи получат walkover.'))return;
+ const r=await api('/teams/disqualify',{method:'POST',body:{team}});
+ $('mgMsg').textContent=r.ok?'Дискв. ок, walkovers: '+(r.walkovers||0):(r.error||'Ошибка');
+ if(r.ok)openManage();
+};
+const ACTION_LABELS={login:'Вход',logout:'Выход',user_create:'Создание аккаунта',user_block:'Блокировка аккаунта',user_unblock:'Разблокировка',user_role:'Смена роли',password_change:'Смена пароля',password_set_first:'Первичная установка пароля',settings_change:'Изменение настроек',match_result:'Результат матча',match_walkover:'Техническое поражение',match_status:'Статус матча',tournament_create:'Создание турнира',tournament_generate:'Формирование матчей',tournament_match_result:'Результат турнирного матча',disqualify:'Дисквалификация',bracket_shuffle:'Жеребьёвка',bracket_swap:'Обмен в сетке',matches_sync:'Синхронизация матчей',invite_create:'Инвайт в команду'};
+function actionLabel(a){return ACTION_LABELS[a]||a}
+if($('mgLogsLoad'))$('mgLogsLoad').onclick=async()=>{
+ const r=await api('/logs?limit=300');
+ const box=$('mgLogs');
+ if(!r.ok){box.innerHTML='<p class="empty">Нет доступа или ошибка</p>';return}
+ if(!r.items||!r.items.length){box.innerHTML='<p class="empty">Журнал пуст</p>';return}
+ box.innerHTML=r.items.map(l=>{
+  const role=l.role?(ROLE_LABEL_UI[l.role]||l.role):'';
+  const who=[l.login||l.name||'—',role].filter(Boolean).join(' · ');
+  return `<div style="padding:6px 0;border-bottom:1px solid var(--line)"><strong>${h(actionLabel(l.action))}</strong><div class="hint">${h(who)} · ${fmtRuDate(l.at)}</div>${l.details?`<div class="hint">${h(l.details)}</div>`:''}</div>`;
+ }).join('');
+};
+async function loadUsersList(){
+ const box=$('mgUsersList'); if(!box)return;
+ const r=await api('/users');
+ if(!r.ok){box.innerHTML='<p class="empty">Нет доступа</p>';return}
+ if(!r.items||!r.items.length){box.innerHTML='<p class="empty">Нет пользователей</p>';return}
+ const me=USER&&USER.login;
+ box.innerHTML=r.items.map(u=>{
+  const role=ROLE_LABEL_UI[u.role]||u.role;
+  const st=u.active? (u.must_set_password?'<span style="color:#f0ad4e">ожидает пароль</span>':'<span style="color:#6c6">активен</span>') : '<span style="color:#e32636">заблокирован</span>';
+  const canToggle=u.login!==me && !(u.role==='owner' && USER && USER.role!=='owner');
+  const btn=(canToggle&&u.totp_enabled?`<button type="button" class="linkbtn mg-user-2fa" data-id="${u.id}" data-login="${h(u.login)}">Сбросить 2FA</button> `:'')+(canToggle?`<button type="button" class="linkbtn mg-user-toggle" data-id="${u.id}" data-active="${u.active?1:0}">${u.active?'Заблокировать':'Разблокировать'}</button>`:'');
+  return `<div style="padding:8px 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between"><div><strong>${h(u.login)}</strong> · ${h(role)}<div class="hint">${st}${u.totp_enabled?' · 2FA включена':''}${u.has_email?' · email для восстановления настроен':' · email не указан'} · создан ${fmtRuDate(u.created_at)}</div></div><div>${btn}</div></div>`;
+ }).join('');
+ box.querySelectorAll('.mg-user-2fa').forEach(b=>b.onclick=async()=>{
+   if(!confirm('Сбросить двухфакторную защиту для «'+b.dataset.login+'»? Все его сессии будут завершены. Делайте это только после проверки личности владельца аккаунта.'))return;
+   const x=await api('/users/'+b.dataset.id,{method:'PATCH',body:{reset_2fa:true}});
+   $('mgMsg').textContent=x.ok?'Двухфакторная защита сброшена. Пользователь войдёт по паролю и сможет включить её заново.':(x.error||'Ошибка');
+   if(x.ok)loadUsersList();
+  });
+ box.querySelectorAll('.mg-user-toggle').forEach(b=>b.onclick=async()=>{
+  const active=!(+b.dataset.active);
+  const x=await api('/users/'+b.dataset.id,{method:'PATCH',body:{active}});
+  $('mgMsg').textContent=x.ok?(active?'Аккаунт разблокирован':'Аккаунт заблокирован'):(x.error||'Ошибка');
+  if(x.ok)loadUsersList();
+ });
+}
+if($('mgUsersLoad'))$('mgUsersLoad').onclick=()=>loadUsersList();
+
+$('mgSaveMvp').onclick=async()=>{
+ const body={};
+ if($('mgMvp').value.trim())body.mvp=$('mgMvp').value.trim(),body.mvpTeam=$('mgMvpTeam').value.trim(),body.mvpNote=$('mgMvpNote').value.trim();
+ if($('mgChamp').value.trim())body.champion=$('mgChamp').value.trim(),body.note=$('mgChampNote').value.trim();
+ if(!body.mvp&&!body.champion){$('mgMsg').textContent='Укажите MVP или чемпиона';return}
+ const r=await api('/archive',{method:'POST',body});
+ $('mgMsg').textContent=r.ok?'Сохранено':(r.error||'Ошибка');
+ if(r.ok)loadArchive();
+};
+$('mgSaveArch').onclick=async()=>{
+ const title=$('mgArchTitle').value.trim(),text=$('mgArchText').value.trim();
+ if(!title){$('mgMsg').textContent='Нужен заголовок';return}
+ const r=await api('/archive',{method:'POST',body:{archiveEntry:{title,text}}});
+ $('mgMsg').textContent=r.ok?'Запись добавлена в архив':(r.error||'Ошибка');
+ if(r.ok){$('mgArchTitle').value='';$('mgArchText').value='';loadArchive()}
+};
+$('mgCreateUser').onclick=async()=>{
+ const login=$('mgUserLogin').value.trim(),pass=$('mgUserPass').value,role=$('mgUserRole').value;
+ const selfSet=$('mgUserSelfSet')&&$('mgUserSelfSet').checked;
+ if(!login){$('mgMsg').textContent='Укажите логин';return}
+ if(!selfSet&&pass.length<8){$('mgMsg').textContent='Пароль от 8 символов или включите «задать при первом входе»';return}
+ const r=await api('/users',{method:'POST',body:{login,pass:selfSet?'':pass,role,email:$('mgUserEmail').value.trim(),self_set:!!selfSet}});
+ $('mgMsg').textContent=r.ok?(selfSet||r.must_set_password?'Аккаунт создан. Логин: '+login+'. Одноразовый код входа (показан один раз, действует 24 ч): '+(r.setup_code||'—')+'. Передайте его лично: после входа пользователь сразу задаст свой пароль.':'Пользователь создан'):(r.error||'Ошибка');
+ if(r.ok){$('mgUserLogin').value='';$('mgUserPass').value='';$('mgUserEmail').value='';loadUsersList()}
+};
+// Двухфакторная защита (TOTP)
+const tfMsg=t=>{$('tfMsg').textContent=t||''};
+function openTwofa(){const d=$('tfDlg');if(!d)return;tfRender();openD(d)}
+function tfRecoveryHtml(codes){return '<p class="hint"><b>Резервные коды.</b> Каждый подходит один раз, если не будет доступа к приложению. Сохраните их в надёжном месте — больше они показаны не будут.</p><pre id="tfCodes" style="user-select:all;padding:10px;border:1px solid var(--line);border-radius:8px;line-height:1.7">'+codes.map(h).join('\n')+'</pre><div class="row"><button class="btn secondary" type="button" id="tfCopy">Скопировать</button></div>'}
+function tfBindCopy(codes){const c=$('tfCopy');if(c)c.onclick=()=>{try{navigator.clipboard.writeText(codes.join('\n'));tfMsg('Скопировано.')}catch(e){tfMsg('Выделите коды и скопируйте вручную.')}}}
+function tfRender(){
+ const b=$('tfBody');tfMsg('');
+ if(USER&&USER.totp){
+  b.innerHTML='<p class="hint">Включена: при входе нужен код из приложения-аутентификатора.</p><label>Пароль<input id="tfPass" type="password" autocomplete="current-password" maxlength="80"></label><label>Код из приложения<input id="tfCode" inputmode="numeric" autocomplete="one-time-code" maxlength="20"></label><div class="row"><button class="btn secondary" type="button" id="tfNew">Новые резервные коды</button><button class="btn" type="button" id="tfOff">Отключить</button></div><div id="tfRec"></div>';
+  $('tfOff').onclick=async()=>{const r=await api('/2fa/disable',{method:'POST',body:{pass:$('tfPass').value,code:$('tfCode').value}});if(r.ok){USER.totp=false;tfRender();tfMsg('Двухфакторная защита отключена.')}else tfMsg(r.error||'Ошибка')};
+  $('tfNew').onclick=async()=>{const r=await api('/2fa/recovery',{method:'POST',body:{pass:$('tfPass').value,code:$('tfCode').value}});if(r.ok){$('tfRec').innerHTML=tfRecoveryHtml(r.recovery);tfBindCopy(r.recovery);tfMsg('Старые резервные коды больше не действуют.')}else tfMsg(r.error||'Ошибка')};
+  return}
+ b.innerHTML='<p class="hint">'+(USER&&USER.must_2fa?'<b>Для администраторов двухфакторная защита обязательна.</b> ':'')+'Даже если пароль утечёт, без кода из приложения (Google Authenticator, Authy, 1Password, Aegis и др.) войти в аккаунт не получится.</p><label>Ваш пароль<input id="tfPass" type="password" autocomplete="current-password" maxlength="80"></label><div class="row"><button class="btn" type="button" id="tfStart">Начать настройку</button></div>';
+ $('tfStart').onclick=async()=>{
+  const r=await api('/2fa/setup',{method:'POST',body:{pass:$('tfPass').value}});
+  if(!r.ok){tfMsg(r.error||'Ошибка');return}
+  b.innerHTML='<p class="hint">1. В приложении выберите «Добавить аккаунт» → «Ввести ключ вручную» и введите этот ключ (тип: по времени):</p><pre style="user-select:all;padding:10px;border:1px solid var(--line);border-radius:8px;font-size:16px;word-break:break-all;white-space:pre-wrap">'+h(r.secret)+'</pre><p class="hint">На телефоне можно нажать: <a href="'+h(r.uri)+'">открыть в приложении</a>.</p><p class="hint">2. Введите 6-значный код, который показало приложение:</p><label>Код<input id="tfCode" inputmode="numeric" autocomplete="one-time-code" maxlength="8"></label><div class="row"><button class="btn" type="button" id="tfOn">Включить</button></div>';
+  $('tfOn').onclick=async()=>{const x=await api('/2fa/enable',{method:'POST',body:{code:$('tfCode').value}});
+   if(x.ok){USER.totp=true;USER.must_2fa=false;b.innerHTML='<p class="hint"><b>Двухфакторная защита включена.</b> Остальные устройства будут разлогинены.</p>'+tfRecoveryHtml(x.recovery);tfBindCopy(x.recovery);tfMsg('')}
+   else tfMsg(x.error||'Ошибка')};
+  $('tfCode').focus()};
+}
+if($('twofaBtn'))$('twofaBtn').onclick=()=>openTwofa();
+if($('tfClose'))$('tfClose').onclick=()=>{$('tfBody').innerHTML='';closeD($('tfDlg'))};
+// Пароль: первичная установка и смена
+function openSetPassword(first){
+ const d=$('pwdDlg'); if(!d)return;
+ $('pwdTitle').textContent=first?'Задайте свой пароль':'Смена пароля';
+ $('pwdHint').textContent=first?'Это первый вход. Придумайте надёжный пароль (не короче 8 символов).':'Введите текущий и новый пароль (не короче 8 символов).';
+ $('pwdCurWrap').style.display=first?'none':'';
+ $('pwdCurrent').value='';$('pwdNew').value='';$('pwdNew2').value='';$('pwdMsg').textContent='';
+ openD(d); $('pwdNew').focus();
+}
+if($('pwdBtn'))$('pwdBtn').onclick=()=>openSetPassword(false);
+if($('pwdCancel'))$('pwdCancel').onclick=()=>{if(USER&&USER.must_set_password){$('pwdMsg').textContent='Нужно задать пароль, чтобы продолжить.';return}closeD($('pwdDlg'))};
+if($('pwdGo'))$('pwdGo').onclick=async()=>{
+ const np=$('pwdNew').value, np2=$('pwdNew2').value, cur=$('pwdCurrent').value;
+ if(np.length<8){$('pwdMsg').textContent='Новый пароль должен быть не короче 8 символов.';return}
+ if(np!==np2){$('pwdMsg').textContent='Пароли не совпадают.';return}
+ const body={pass:np}; if(!(USER&&USER.must_set_password))body.current=cur;
+ const r=await api('/password',{method:'POST',body});
+ if(r.ok){if(USER)USER.must_set_password=false;$('pwdMsg').textContent='Пароль сохранён.';setTimeout(()=>closeD($('pwdDlg')),600)}
+ else $('pwdMsg').textContent=r.error||'Ошибка';
+};
+
+
+// Делегирование кликов админ-бара (надёжнее, чем onclick на каждой кнопке)
+const adminbarEl=$('adminbar');
+if(adminbarEl){
+ adminbarEl.addEventListener('click',e=>{
+  const btn=e.target.closest('button,a');
+  if(!btn||!adminbarEl.contains(btn))return;
+  const id=btn.id;
+  if(id==='editBtn'){e.preventDefault();openEditPanel();return}
+  if(id==='manageBtn'){e.preventDefault();openManage();return}
+  if(id==='capBtn'){e.preventDefault();openCapPanel();return}
+  if(id==='judgeBtn'){e.preventDefault();openJudgePanel();return}
+  if(id==='inbBtn'){e.preventDefault();if(typeof loadRegs==='function')loadRegs();if(inb)openD(inb);return}
+  if(id==='regBtn'){e.preventDefault();DATA.regOpen=!DATA.regOpen;saveDraft();renderAll();updateAdminButtons();return}
+  if(id==='bkBtn'){e.preventDefault();(async()=>{
+    try{
+      const r=await fetch('/api/backup',{credentials:'same-origin'});
+      if(!r.ok){const j=await r.json().catch(()=>({}));alert(j.error||'Не удалось скачать резервную копию');return}
+      const blob=await r.blob();
+      const url=URL.createObjectURL(blob);
+      const a=document.createElement('a');a.href=url;a.download='major-css-backup.json';a.style.display='none';
+      document.body.appendChild(a);a.click();a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),1500);
+      alert('Json успешно загружен\n\nJson загружен в папку «Загрузки» (Downloads) вашего браузера.\nФайл: major-css-backup.json');
+    }catch(err){alert('Ошибка загрузки резервной копии')}
+  })();return}
+  if(id==='logout'){e.preventDefault();logout();return}
+  if(id==='pwdBtn'){e.preventDefault();openSetPassword(false);return}
+ });
+}
+// На всякий случай прямые обработчики
+if($('editBtn'))$('editBtn').onclick=e=>{e.preventDefault();openEditPanel()};
+if($('manageBtn'))$('manageBtn').onclick=e=>{e.preventDefault();openManage()};
+if($('capBtn'))$('capBtn').onclick=e=>{e.preventDefault();openCapPanel()};
+if($('judgeBtn'))$('judgeBtn').onclick=e=>{e.preventDefault();openJudgePanel()};
+if($('capClose'))$('capClose').onclick=()=>closeD($('capDlg'));
+
+async function init(){
+ try{const r=await fetch('/api/ping');API=r.ok&&(await r.json()).ok===true}catch(e){API=false}
+ if(API){const d=await api('/data');if(d.ok&&d.site)BASE=d.site;REGST=d.reg||null;
+  await checkMe();
+  $('register').hidden=false;renderReg();$('applyNote').hidden=true;$('applyBtn').href='#register';$('applyBtn').removeAttribute('target');$('applyBtn').textContent='Подать заявку';
+  if($('applyTxt'))$('applyTxt').textContent='Заполните форму ниже. При свободном месте заявка принимается автоматически.';
+  if($('edHint'))$('edHint').textContent='Изменения сохраняются на сервере и сразу видны всем посетителям.';
+  loadRatings();loadArchive()}
+ render();checkConfirm()}
+
+init();
+</script>
+</body>
+</html>
